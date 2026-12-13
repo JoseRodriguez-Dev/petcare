@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Crear cuenta · PetCare</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Raleway:wght@600;700&display=swap">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/icons.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/pages.css">
+</head>
+<body>
+  <div class="acceso">
+    <aside class="acceso__panel">
+      <a class="logo" href="../index.html"><span class="logo__marca" aria-hidden="true"><span class="icon icon--lg i-paw"></span></span>PetCare</a>
+      <p class="h1">Crea tu cuenta en menos de un minuto</p>
+      <p>Registra a tus mascotas, compara planes y deja de perder el carné de vacunas.</p>
+      <div class="acceso__foto foto-mascotas" role="img" aria-label="Un perro y un gato sonrientes"></div>
+    </aside>
+
+    <main class="acceso__principal">
+      <form class="formulario formulario--ancho" action="registrar-mascota.html">
+        <div class="pila pila--apretada">
+          <h1>Crea tu cuenta</h1>
+          <p class="texto-sec">¿Cómo vas a usar PetCare?</p>
+        </div>
+        <fieldset class="pestanas pestanas--llenas" aria-label="Tipo de cuenta">
+          <label class="pestana"><input class="sr-only" type="radio" name="rol" value="dueno" checked>Soy dueño de mascota</label>
+          <label class="pestana"><input class="sr-only" type="radio" name="rol" value="veterinaria">Soy veterinaria</label>
+        </fieldset>
+        <div class="campo--doble">
+          <label class="campo">
+            <span class="campo__etiqueta">Nombre completo</span>
+            <input class="campo__control" type="text" name="nombre" placeholder="Laura Martínez" autocomplete="name" required>
+          </label>
+          <label class="campo">
+            <span class="campo__etiqueta">Teléfono</span>
+            <input class="campo__control" type="tel" name="telefono" placeholder="300 123 4567" autocomplete="tel" required>
+          </label>
+        </div>
+        <label class="campo">
+          <span class="campo__etiqueta">Correo electrónico</span>
+          <input class="campo__control" type="email" name="correo" placeholder="nombre@correo.com" autocomplete="email" required>
+        </label>
+        <label class="campo">
+          <span class="campo__etiqueta">Contraseña</span>
+          <span class="campo__clave"><input class="campo__control" type="password" name="clave" placeholder="Mínimo 8 caracteres, una mayúscula y un número" minlength="8" autocomplete="new-password" required><span class="icon i-eye" aria-hidden="true"></span></span>
+        </label>
+        <label class="casilla texto-pequeno texto-sec">
+          <input type="checkbox" name="autorizacion" required>
+          Autorizo el tratamiento de mis datos personales según la Ley 1581 de 2012 y acepto los términos de uso.
+        </label>
+        <button class="boton boton--primario boton--bloque" type="submit">Crear cuenta</button>
+        <p class="separador-texto texto-sec">¿Ya tienes cuenta? <a class="enlace" href="login.html">Inicia sesión</a></p>
+      </form>
+    </main>
+  </div>
+</body>
+</html>

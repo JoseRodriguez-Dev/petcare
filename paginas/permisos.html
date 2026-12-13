@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Permisos de acceso · Foxy · PetCare</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Raleway:wght@600;700&display=swap">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/icons.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/pages.css">
+</head>
+<body>
+  <header class="barra">
+    <div class="barra__interior contenedor">
+      <a class="logo" href="panel.html"><span class="logo__marca" aria-hidden="true"><span class="icon icon--lg i-paw"></span></span>PetCare</a>
+      <nav class="nav" aria-label="Principal">
+        <a class="nav__enlace" href="panel.html">Inicio</a>
+        <a class="nav__enlace" href="veterinarias.html">Veterinarias</a>
+        <a class="nav__enlace" href="mascota.html" aria-current="page">Mis mascotas</a>
+      </nav>
+      <div class="barra__acciones">
+        <button class="boton-icono" type="button" aria-label="Notificaciones"><span class="icon icon--lg i-bell"></span></button>
+        <a class="usuario" href="../index.html" title="Cerrar sesión"><span class="avatar">LM</span>Laura Martínez<span class="icon icon--sm i-chevron-down texto-sec"></span></a>
+      </div>
+    </div>
+  </header>
+
+  <main class="app contenedor">
+    <div class="estrecho estrecho--permisos pila pila--amplia">
+      <nav aria-label="Ruta"><ol class="migas"><li><a href="panel.html">Mis mascotas</a></li><li><a href="mascota.html">Foxy</a></li><li>Permisos de acceso</li></ol></nav>
+      <div class="pila pila--apretada">
+        <h1>Permisos de acceso</h1>
+        <p class="texto-sec">Solo tú y las veterinarias que autorices pueden ver el historial médico de Foxy.</p>
+      </div>
+
+      <ul class="lista" aria-label="Veterinarias">
+        <li class="permiso">
+          <span class="mosaico"><span class="icon icon--lg i-stethoscope"></span></span>
+          <div class="crecer">
+            <p class="texto-fuerte" id="vet-sanroque">Clínica Veterinaria San Roque</p>
+            <p class="texto-pequeno permiso__estado--activo">Puede ver y registrar medicación, procedimientos y vacunas</p>
+            <p class="texto-pequeno texto-sec permiso__estado--inactivo">Sin acceso</p>
+          </div>
+          <label class="interruptor"><input type="checkbox" role="switch" aria-labelledby="vet-sanroque" checked></label>
+        </li>
+        <li class="permiso">
+          <span class="mosaico"><span class="icon icon--lg i-stethoscope"></span></span>
+          <div class="crecer">
+            <p class="texto-fuerte" id="vet-huellitas">Veterinaria Huellitas Suba</p>
+            <p class="texto-pequeno permiso__estado--activo">Puede ver y registrar medicación, procedimientos y vacunas</p>
+            <p class="texto-pequeno texto-sec permiso__estado--inactivo">Sin acceso</p>
+          </div>
+          <label class="interruptor"><input type="checkbox" role="switch" aria-labelledby="vet-huellitas"></label>
+        </li>
+        <li class="permiso">
+          <span class="mosaico"><span class="icon icon--lg i-stethoscope"></span></span>
+          <div class="crecer">
+            <p class="texto-fuerte" id="vet-vetcare">VetCare Suba</p>
+            <p class="texto-pequeno permiso__estado--activo">Puede ver y registrar medicación, procedimientos y vacunas</p>
+            <p class="texto-pequeno texto-sec permiso__estado--inactivo">Acceso retirado el 20 ago. 2026</p>
+          </div>
+          <label class="interruptor"><input type="checkbox" role="switch" aria-labelledby="vet-vetcare"></label>
+        </li>
+      </ul>
+
+      <div class="fila fila--envuelve">
+        <a class="boton boton--secundario" href="veterinarias.html"><span class="icon icon--sm i-plus"></span>Compartir con otra veterinaria</a>
+        <p class="fila fila--apretada texto-pequeno texto-sec crecer"><span class="icon icon--sm i-lock"></span>Puedes retirar el acceso cuando quieras. La veterinaria dejará de ver el historial de inmediato.</p>
+      </div>
+    </div>
+  </main>
+</body>
+</html>

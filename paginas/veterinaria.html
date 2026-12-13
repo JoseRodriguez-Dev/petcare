@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Clínica Veterinaria San Roque · PetCare</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Raleway:wght@600;700&display=swap">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/icons.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/pages.css">
+</head>
+<body>
+  <header class="barra">
+    <div class="barra__interior contenedor">
+      <a class="logo" href="panel.html"><span class="logo__marca" aria-hidden="true"><span class="icon icon--lg i-paw"></span></span>PetCare</a>
+      <nav class="nav" aria-label="Principal">
+        <a class="nav__enlace" href="panel.html">Inicio</a>
+        <a class="nav__enlace" href="veterinarias.html" aria-current="page">Veterinarias</a>
+        <a class="nav__enlace" href="mascota.html">Mis mascotas</a>
+      </nav>
+      <div class="barra__acciones">
+        <button class="boton-icono" type="button" aria-label="Notificaciones"><span class="icon icon--lg i-bell"></span></button>
+        <a class="usuario" href="../index.html" title="Cerrar sesión"><span class="avatar">LM</span>Laura Martínez<span class="icon icon--sm i-chevron-down texto-sec"></span></a>
+      </div>
+    </div>
+  </header>
+
+  <main class="app contenedor pila pila--amplia">
+    <nav aria-label="Ruta"><ol class="migas"><li><a href="veterinarias.html">Veterinarias cercanas</a></li><li>Clínica Veterinaria San Roque</li></ol></nav>
+
+    <section class="tarjeta ficha">
+      <span class="mosaico"><span class="icon icon--2xl i-stethoscope"></span></span>
+      <div class="pila pila--media">
+        <h1>Clínica Veterinaria San Roque</h1>
+        <p class="texto-sec">Cra. 104 #139-20, Suba · Bogotá</p>
+        <div class="chips">
+          <span class="chip"><span class="icon icon--xs i-map-pin"></span>0,8 km</span>
+          <span class="chip chip--exito"><span class="icon icon--xs i-clock"></span>Abierto · hasta 8:00 p. m.</span>
+          <a class="chip" href="tel:6015550192"><span class="icon icon--xs i-phone"></span>601 555 0192</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="rejilla-perfil">
+      <aside class="pila">
+        <section class="tarjeta pila pila--media">
+          <h2 class="h3">Servicios</h2>
+          <ul class="chips">
+            <li class="chip chip--neutro">Consulta general</li>
+            <li class="chip chip--neutro">Vacunación</li>
+            <li class="chip chip--neutro">Cirugía</li>
+            <li class="chip chip--neutro">Laboratorio</li>
+            <li class="chip chip--neutro">Urgencias 24 h</li>
+            <li class="chip chip--neutro">Desparasitación</li>
+          </ul>
+        </section>
+        <section class="tarjeta pila pila--media">
+          <h2 class="h3">Horario de atención</h2>
+          <dl class="horario">
+            <div><dt>Lunes a viernes</dt><dd>7:00 a. m. – 8:00 p. m.</dd></div>
+            <div><dt>Sábados</dt><dd>8:00 a. m. – 4:00 p. m.</dd></div>
+            <div><dt>Domingos y festivos</dt><dd>Solo urgencias</dd></div>
+          </dl>
+        </section>
+      </aside>
+
+      <form class="pila" action="solicitud-enviada.html">
+        <div class="planes-cabecera">
+          <div class="pila pila--apretada crecer">
+            <h2>Planes de afiliación</h2>
+            <p class="texto-sec">Compara qué cubre cada plan antes de afiliar a tu mascota.</p>
+          </div>
+          <label class="campo">
+            <span class="campo__etiqueta">Mascota a afiliar</span>
+            <select class="campo__control" name="mascota">
+              <option>Foxy · Perro criollo</option>
+              <option>Mía · Husky siberiana</option>
+            </select>
+          </label>
+        </div>
+        <div class="rejilla-2">
+          <article class="tarjeta tarjeta--sombra plan">
+            <div class="plan__cabecera">
+              <div class="crecer"><h3>Plan Básico</h3><p class="texto-pequeno texto-sec">Controles y vacunas al día</p></div>
+              <p class="plan__valor"><span class="plan__precio">$45.000</span><span class="texto-pequeno texto-sec">por mes</span></p>
+            </div>
+            <ul class="plan__coberturas">
+              <li><span class="icon i-check-circle"></span>2 consultas generales al año</li>
+              <li><span class="icon i-check-circle"></span>Esquema de vacunación</li>
+              <li><span class="icon i-check-circle"></span>10 % en medicamentos</li>
+            </ul>
+            <button class="boton boton--primario boton--bloque" type="submit" name="plan" value="basico">Solicitar Plan Básico</button>
+          </article>
+          <article class="tarjeta tarjeta--sombra plan">
+            <div class="plan__cabecera">
+              <div class="crecer"><h3>Plan Integral</h3><p class="texto-pequeno texto-sec">Cobertura completa para tu mascota</p></div>
+              <p class="plan__valor"><span class="plan__precio">$89.000</span><span class="texto-pequeno texto-sec">por mes</span></p>
+            </div>
+            <ul class="plan__coberturas">
+              <li><span class="icon i-check-circle"></span>4 consultas al año y urgencias</li>
+              <li><span class="icon i-check-circle"></span>Vacunas y desparasitación</li>
+              <li><span class="icon i-check-circle"></span>20 % en cirugías y laboratorio</li>
+            </ul>
+            <button class="boton boton--primario boton--bloque" type="submit" name="plan" value="integral">Solicitar Plan Integral</button>
+          </article>
+        </div>
+      </form>
+    </div>
+  </main>
+</body>
+</html>

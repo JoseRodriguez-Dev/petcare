@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PetCare · Veterinarias de confianza y el historial de tu mascota</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Raleway:wght@600;700&display=swap">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/icons.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body class="pagina-publica">
+  <header class="barra barra--publica">
+    <div class="barra__interior contenedor">
+      <a class="logo" href="index.html"><span class="logo__marca" aria-hidden="true"><span class="icon icon--lg i-paw"></span></span>PetCare</a>
+      <nav class="nav" aria-label="Principal">
+        <a class="nav__enlace" href="index.html" aria-current="page">Inicio</a>
+        <a class="nav__enlace" href="#como-funciona">Cómo funciona</a>
+        <a class="nav__enlace" href="#veterinarias">Veterinarias</a>
+        <a class="nav__enlace" href="#para-quien">Planes</a>
+        <a class="nav__enlace" href="#para-quien">Para veterinarias</a>
+      </nav>
+      <div class="barra__acciones">
+        <a class="boton boton--texto" href="paginas/login.html">Iniciar sesión</a>
+        <a class="boton boton--primario" href="paginas/registro.html">Registrarse</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="heroe" aria-labelledby="titulo-heroe">
+      <div class="heroe__interior contenedor">
+        <div class="heroe__texto">
+          <p class="etiqueta heroe__eyebrow">PLATAFORMA DE SALUD PARA MASCOTAS</p>
+          <h1 class="display heroe__titulo" id="titulo-heroe">Veterinarias de confianza <span>y su historial siempre contigo</span></h1>
+          <p class="texto-sec">Compara servicios, horarios y planes de afiliación de las veterinarias cerca de tu casa. La historia médica de tu mascota queda en un solo lugar, aunque cambies de clínica.</p>
+          <div class="fila">
+            <a class="boton boton--primario" href="paginas/login.html">Buscar veterinarias cerca</a>
+            <a class="boton boton--secundario" href="paginas/registro.html">Crear cuenta gratis</a>
+          </div>
+          <p class="fila fila--apretada texto-pequeno texto-sec"><span class="icon icon--sm i-lock"></span>Tus datos protegidos según la Ley 1581 de 2012</p>
+        </div>
+      </div>
+
+      <div class="heroe__visual">
+        <svg class="sr-only" aria-hidden="true" focusable="false">
+          <clipPath id="forma-heroe" clipPathUnits="objectBoundingBox">
+            <path d="M.2297 0H1V.9286C.8243 1.0071 .5676 1 .3378 .9543C.1622 .9214 .0405 .8071 .0838 .6714C.1284 .5357 .277 .4714 .2378 .3257C.2027 .2 .0946 .0886 .2297 0Z"/>
+          </clipPath>
+        </svg>
+        <div class="heroe__forma"><div class="heroe__foto foto-mascotas" role="img" aria-label="Un perro y un gato sonrientes"></div></div>
+        <div class="flotante flotante--historial">
+          <span class="mosaico mosaico--sm"><span class="icon i-pill"></span></span>
+          <div>
+            <p class="etiqueta texto-sec">Historial de Foxy</p>
+            <p class="texto-fuerte">Amoxicilina 250 mg · cada 12 h</p>
+          </div>
+        </div>
+        <p class="flotante flotante--plan"><span class="icon icon--sm i-shield-check"></span>Plan Integral activo</p>
+      </div>
+    </section>
+
+    <ul class="beneficios contenedor" aria-label="Beneficios">
+      <li class="tarjeta tarjeta--sombra beneficio">
+        <span class="mosaico"><span class="icon icon--lg i-map-pin"></span></span>
+        <div><p class="texto-fuerte">Veterinarias cercanas</p><p class="texto-pequeno texto-sec">Mapa y lista con filtro de distancia</p></div>
+      </li>
+      <li class="tarjeta tarjeta--sombra beneficio">
+        <span class="mosaico"><span class="icon icon--lg i-shield-check"></span></span>
+        <div><p class="texto-fuerte">Planes comparables</p><p class="texto-pequeno texto-sec">Mira qué cubre cada plan y su precio</p></div>
+      </li>
+      <li class="tarjeta tarjeta--sombra beneficio">
+        <span class="mosaico"><span class="icon icon--lg i-file-text"></span></span>
+        <div><p class="texto-fuerte">Historial en un solo lugar</p><p class="texto-pequeno texto-sec">Medicación, procedimientos y vacunas</p></div>
+      </li>
+      <li class="tarjeta tarjeta--sombra beneficio">
+        <span class="mosaico"><span class="icon icon--lg i-lock"></span></span>
+        <div><p class="texto-fuerte">Tú decides el acceso</p><p class="texto-pequeno texto-sec">Autoriza o retira veterinarias</p></div>
+      </li>
+    </ul>
+
+    <section class="seccion seccion--alterna" id="como-funciona" aria-labelledby="titulo-pasos">
+      <div class="contenedor">
+        <header class="seccion__cabecera">
+          <span class="estado estado--info">CÓMO FUNCIONA</span>
+          <h2 class="h1" id="titulo-pasos">Tres pasos para cuidar mejor a tu mascota</h2>
+          <p class="texto-sec">Pensado a partir de entrevistas con dueños de mascotas y veterinarias de Suba y Soacha.</p>
+        </header>
+        <ol class="pasos">
+          <li class="tarjeta paso">
+            <div class="fila"><span class="paso__numero" aria-hidden="true"></span><span class="icon icon--xl i-search texto-azul"></span></div>
+            <h3>Busca cerca de ti</h3>
+            <p class="texto-sec">Comparte tu ubicación y encuentra veterinarias en un radio de 1, 3 o 5 km, con sus servicios y horarios.</p>
+          </li>
+          <li class="tarjeta paso">
+            <div class="fila"><span class="paso__numero" aria-hidden="true"></span><span class="icon icon--xl i-shield-check texto-azul"></span></div>
+            <h3>Compara y afilia</h3>
+            <p class="texto-sec">Revisa qué cubre cada plan de afiliación y su precio. Solicita la afiliación de tu mascota en línea.</p>
+          </li>
+          <li class="tarjeta paso">
+            <div class="fila"><span class="paso__numero" aria-hidden="true"></span><span class="icon icon--xl i-file-text texto-azul"></span></div>
+            <h3>Consulta el historial</h3>
+            <p class="texto-sec">La veterinaria registra medicación, procedimientos y vacunas. Tú los ves cuando los necesites.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="seccion" id="para-quien" aria-label="Para quién es PetCare">
+      <div class="audiencias contenedor">
+        <article class="audiencia">
+          <p class="etiqueta">PARA DUEÑOS DE MASCOTAS</p>
+          <h2>Elige con confianza, no solo por cercanía</h2>
+          <ul class="audiencia__lista">
+            <li><span class="icon i-check-circle"></span>Compara veterinarias, servicios y horarios</li>
+            <li><span class="icon i-check-circle"></span>Conoce qué cubre cada plan antes de pagar</li>
+            <li><span class="icon i-check-circle"></span>Lleva el carné de vacunas siempre en tu cuenta</li>
+          </ul>
+          <a class="boton boton--primario" href="paginas/registro.html">Crear mi cuenta</a>
+        </article>
+        <article class="audiencia audiencia--oscura">
+          <p class="etiqueta">PARA VETERINARIAS</p>
+          <h2>Da a conocer tus planes y atiende con antecedentes</h2>
+          <ul class="audiencia__lista">
+            <li><span class="icon i-check-circle"></span>Publica tus planes de afiliación</li>
+            <li><span class="icon i-check-circle"></span>Acepta o rechaza solicitudes en línea</li>
+            <li><span class="icon i-check-circle"></span>Registra medicación y procedimientos con trazabilidad</li>
+          </ul>
+          <a class="boton boton--secundario" href="paginas/registro.html">Registrar mi veterinaria</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="contenedor seccion seccion--sin-arriba" id="veterinarias" aria-labelledby="titulo-destacadas">
+      <div class="app__cabecera">
+        <div class="pila pila--apretada">
+          <h2 class="h1" id="titulo-destacadas">Veterinarias cerca de Suba</h2>
+          <p class="texto-sec">Una muestra de las clínicas aliadas en tu zona.</p>
+        </div>
+        <a class="boton boton--texto" href="paginas/login.html">Ver todas las veterinarias →</a>
+      </div>
+      <div class="rejilla-3">
+        <a class="tarjeta tarjeta--sombra tarjeta--enlace vet" href="paginas/login.html">
+          <div class="vet__cabecera">
+            <span class="mosaico"><span class="icon icon--lg i-stethoscope"></span></span>
+            <div class="crecer"><h3 class="vet__nombre">Clínica Veterinaria San Roque</h3><p class="texto-pequeno texto-sec">Cra. 104 #139-20, Suba</p></div>
+            <span class="icon icon--chevron i-chevron-right"></span>
+          </div>
+          <div class="chips"><span class="chip"><span class="icon icon--xs i-map-pin"></span>0,8 km</span><span class="chip chip--exito"><span class="icon icon--xs i-clock"></span>Abierto · hasta 8:00 p. m.</span></div>
+          <p class="vet__planes"><span class="icon icon--sm i-shield-check"></span>2 planes de afiliación disponibles</p>
+        </a>
+        <a class="tarjeta tarjeta--sombra tarjeta--enlace vet" href="paginas/login.html">
+          <div class="vet__cabecera">
+            <span class="mosaico"><span class="icon icon--lg i-stethoscope"></span></span>
+            <div class="crecer"><h3 class="vet__nombre">Veterinaria Huellitas Suba</h3><p class="texto-pequeno texto-sec">Cl. 145 #91-19, Suba</p></div>
+            <span class="icon icon--chevron i-chevron-right"></span>
+          </div>
+          <div class="chips"><span class="chip"><span class="icon icon--xs i-map-pin"></span>1,4 km</span><span class="chip chip--exito"><span class="icon icon--xs i-clock"></span>Abierto · hasta 6:00 p. m.</span></div>
+          <p class="vet__planes"><span class="icon icon--sm i-shield-check"></span>1 plan de afiliación disponible</p>
+        </a>
+        <a class="tarjeta tarjeta--sombra tarjeta--enlace vet" href="paginas/login.html">
+          <div class="vet__cabecera">
+            <span class="mosaico"><span class="icon icon--lg i-stethoscope"></span></span>
+            <div class="crecer"><h3 class="vet__nombre">VetCare Suba</h3><p class="texto-pequeno texto-sec">Av. Suba #115-58</p></div>
+            <span class="icon icon--chevron i-chevron-right"></span>
+          </div>
+          <div class="chips"><span class="chip"><span class="icon icon--xs i-map-pin"></span>2,6 km</span><span class="chip chip--exito"><span class="icon icon--xs i-clock"></span>Abierto 24 horas</span></div>
+          <p class="vet__planes"><span class="icon icon--sm i-shield-check"></span>3 planes de afiliación disponibles</p>
+        </a>
+      </div>
+    </section>
+
+    <section class="cita" aria-label="Lo que nos dijeron en las entrevistas">
+      <figure class="cita__interior contenedor">
+        <span class="mosaico"><span class="icon icon--2xl i-paw texto-azul"></span></span>
+        <div class="pila pila--media">
+          <p class="etiqueta">LO QUE NOS DIJERON EN LAS ENTREVISTAS</p>
+          <blockquote class="h1">“Ahora puedo estar más atenta a la historia clínica de mis mascotas.”</blockquote>
+          <figcaption class="texto-fuerte">Laura, dueña de dos perros en Suba</figcaption>
+        </div>
+      </figure>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <div class="pie__columnas">
+        <div class="pila pila--media">
+          <a class="logo logo--inverso" href="index.html"><span class="logo__marca" aria-hidden="true"><span class="icon icon--lg i-paw"></span></span>PetCare</a>
+          <p>Encuentra una veterinaria confiable, afilia a tu mascota a un plan de salud y lleva su historial médico siempre contigo.</p>
+        </div>
+        <nav aria-label="Para dueños">
+          <p class="pie__titulo">Para dueños</p>
+          <ul><li><a href="paginas/login.html">Buscar veterinarias</a></li><li><a href="paginas/login.html">Planes de afiliación</a></li><li><a href="paginas/login.html">Historial médico</a></li><li><a href="paginas/login.html">Permisos de acceso</a></li></ul>
+        </nav>
+        <nav aria-label="Para veterinarias">
+          <p class="pie__titulo">Para veterinarias</p>
+          <ul><li><a href="paginas/registro.html">Publicar planes</a></li><li><a href="paginas/login.html">Gestionar afiliaciones</a></li><li><a href="paginas/login.html">Registrar historial</a></li></ul>
+        </nav>
+        <nav aria-label="Ayuda">
+          <p class="pie__titulo">Ayuda</p>
+          <ul><li><a href="#como-funciona">Cómo funciona</a></li><li><a href="#como-funciona">Preguntas frecuentes</a></li><li><a href="mailto:hola@petcare.co">Contacto</a></li></ul>
+        </nav>
+        <div>
+          <p class="pie__titulo">Contacto</p>
+          <ul class="pie__contacto">
+            <li><span class="icon icon--sm i-mail"></span>hola@petcare.co</li>
+            <li><span class="icon icon--sm i-phone"></span>601 555 0100</li>
+            <li><span class="icon icon--sm i-map-pin"></span>Bogotá, Colombia</li>
+          </ul>
+        </div>
+      </div>
+      <div class="pie__legal">
+        <p>© 2026 PetCare · Proyecto académico · Corporación Universitaria Iberoamericana</p>
+        <a href="paginas/registro.html">Política de tratamiento de datos (Ley 1581 de 2012)</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

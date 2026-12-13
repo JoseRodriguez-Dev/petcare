@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pacientes · Panel veterinaria · PetCare</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Raleway:wght@600;700&display=swap">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/icons.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/pages.css">
+</head>
+<body>
+  <div class="clinica">
+    <aside class="menu-lateral">
+      <a class="logo logo--inverso" href="clinica-resumen.html">
+        <span class="logo__marca" aria-hidden="true"><span class="icon icon--lg i-paw"></span></span>
+        <span class="menu-lateral__marca">PetCare<small>Panel veterinaria</small></span>
+      </a>
+      <nav aria-label="Panel veterinaria">
+        <a class="menu-lateral__enlace" href="clinica-resumen.html"><span class="icon i-home"></span>Resumen</a>
+        <a class="menu-lateral__enlace" href="clinica-solicitudes.html"><span class="icon i-file-text"></span>Solicitudes<span class="contador">3</span></a>
+        <a class="menu-lateral__enlace" href="clinica-pacientes.html" aria-current="page"><span class="icon i-users"></span>Pacientes</a>
+        <a class="menu-lateral__enlace" href="clinica-planes.html"><span class="icon i-shield-check"></span>Mis planes</a>
+      </nav>
+      <div class="menu-lateral__pie">
+        <div class="menu-lateral__usuario"><span class="avatar">AG</span><p>Dra. Andrea Gómez<small>Clínica San Roque</small></p></div>
+        <a class="menu-lateral__enlace" href="login.html"><span class="icon i-logout"></span>Cerrar sesión</a>
+      </div>
+    </aside>
+
+    <main class="clinica__contenido pacientes">
+      <div class="pila pila--apretada">
+        <h1>Pacientes</h1>
+        <p class="texto-sec">Mascotas afiliadas cuyos dueños autorizaron el acceso a su historial.</p>
+      </div>
+
+      <div class="fila fila--envuelve">
+        <label class="buscador crecer">
+          <span class="icon i-search"></span>
+          <span class="sr-only">Buscar paciente</span>
+          <input type="search" name="q" placeholder="Buscar por mascota o dueño">
+        </label>
+        <fieldset class="pestanas" aria-label="Filtrar por plan">
+          <label class="pestana"><input class="sr-only" type="radio" name="plan" id="plan-todos" checked>Todos</label>
+          <label class="pestana"><input class="sr-only" type="radio" name="plan" id="plan-integral">Plan Integral</label>
+          <label class="pestana"><input class="sr-only" type="radio" name="plan" id="plan-basico">Plan Básico</label>
+        </fieldset>
+      </div>
+
+      <div class="tabla-contenedor">
+        <table class="tabla">
+          <thead>
+            <tr><th scope="col">Mascota</th><th scope="col">Dueño</th><th scope="col">Plan</th><th scope="col">Último registro</th><th scope="col" class="tabla__acciones">Acciones</th></tr>
+          </thead>
+          <tbody>
+            <tr class="paciente" data-plan="integral">
+              <td><div class="fila"><span class="mosaico mosaico--sm mosaico--redondo mosaico--mascota"><span class="icon icon--sm i-paw"></span></span><div><p class="texto-fuerte">Foxy</p><p class="texto-pequeno texto-sec">Perro criollo · 4 años</p></div></div></td>
+              <td>Laura Martínez</td><td><span class="estado estado--info">Plan Integral</span></td><td class="texto-sec">Amoxicilina · 12 oct.</td>
+              <td class="tabla__acciones"><a class="boton boton--texto boton--compacto" href="clinica-registro.html">Ver historial</a></td>
+            </tr>
+            <tr class="paciente" data-plan="basico">
+              <td><div class="fila"><span class="mosaico mosaico--sm mosaico--redondo mosaico--mascota"><span class="icon icon--sm i-paw"></span></span><div><p class="texto-fuerte">Max</p><p class="texto-pequeno texto-sec">Labrador · 8 años</p></div></div></td>
+              <td>Andrés Gil</td><td><span class="estado estado--info">Plan Básico</span></td><td class="texto-sec">Polivalente · 28 oct.</td>
+              <td class="tabla__acciones"><a class="boton boton--texto boton--compacto" href="clinica-registro.html">Ver historial</a></td>
+            </tr>
+            <tr class="paciente" data-plan="integral">
+              <td><div class="fila"><span class="mosaico mosaico--sm mosaico--redondo mosaico--mascota"><span class="icon icon--sm i-paw"></span></span><div><p class="texto-fuerte">Rocky</p><p class="texto-pequeno texto-sec">Bulldog francés · 5 años</p></div></div></td>
+              <td>Diana Castro</td><td><span class="estado estado--info">Plan Integral</span></td><td class="texto-sec">Control general · 19 oct.</td>
+              <td class="tabla__acciones"><a class="boton boton--texto boton--compacto" href="clinica-registro.html">Ver historial</a></td>
+            </tr>
+            <tr class="paciente" data-plan="basico">
+              <td><div class="fila"><span class="mosaico mosaico--sm mosaico--redondo mosaico--mascota"><span class="icon icon--sm i-paw"></span></span><div><p class="texto-fuerte">Nala</p><p class="texto-pequeno texto-sec">Gata siamés · 2 años</p></div></div></td>
+              <td>Jorge Pineda</td><td><span class="estado estado--info">Plan Básico</span></td><td class="texto-sec">Desparasitación · 3 oct.</td>
+              <td class="tabla__acciones"><a class="boton boton--texto boton--compacto" href="clinica-registro.html">Ver historial</a></td>
+            </tr>
+            <tr class="paciente" data-plan="integral">
+              <td><div class="fila"><span class="mosaico mosaico--sm mosaico--redondo mosaico--mascota"><span class="icon icon--sm i-paw"></span></span><div><p class="texto-fuerte">Simba</p><p class="texto-pequeno texto-sec">Golden retriever · 7 años</p></div></div></td>
+              <td>Marta León</td><td><span class="estado estado--info">Plan Integral</span></td><td class="texto-sec">Radiografía · 25 sep.</td>
+              <td class="tabla__acciones"><a class="boton boton--texto boton--compacto" href="clinica-registro.html">Ver historial</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Panel principal · PetCare</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Raleway:wght@600;700&display=swap">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/icons.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/pages.css">
+</head>
+<body>
+  <header class="barra">
+    <div class="barra__interior contenedor">
+      <a class="logo" href="panel.html"><span class="logo__marca" aria-hidden="true"><span class="icon icon--lg i-paw"></span></span>PetCare</a>
+      <nav class="nav" aria-label="Principal">
+        <a class="nav__enlace" href="panel.html" aria-current="page">Inicio</a>
+        <a class="nav__enlace" href="veterinarias.html">Veterinarias</a>
+        <a class="nav__enlace" href="mascota.html">Mis mascotas</a>
+      </nav>
+      <div class="barra__acciones">
+        <button class="boton-icono" type="button" aria-label="Notificaciones"><span class="icon icon--lg i-bell"></span></button>
+        <a class="usuario" href="../index.html" title="Cerrar sesión"><span class="avatar">LM</span>Laura Martínez<span class="icon icon--sm i-chevron-down texto-sec"></span></a>
+      </div>
+    </div>
+  </header>
+
+  <main class="app contenedor">
+    <div class="app__cabecera">
+      <div>
+        <p class="texto-pequeno texto-sec">Domingo, 8 de noviembre</p>
+        <h1>Hola, Laura</h1>
+      </div>
+      <a class="boton boton--primario" href="veterinarias.html">Buscar veterinarias cerca</a>
+    </div>
+
+    <div class="rejilla-panel">
+      <div class="pila">
+        <div class="fila fila--entre">
+          <h2>Mis mascotas</h2>
+          <a class="boton boton--secundario" href="registrar-mascota.html"><span class="icon icon--sm i-plus"></span>Registrar mascota</a>
+        </div>
+        <div class="rejilla-2">
+          <a class="tarjeta tarjeta--sombra tarjeta--enlace mascota" href="mascota.html">
+            <span class="mosaico mosaico--md mosaico--redondo mosaico--mascota"><span class="icon icon--xl i-paw"></span></span>
+            <div class="crecer">
+              <h3 class="mascota__nombre">Foxy</h3>
+              <p class="texto-pequeno texto-sec">Perro criollo · 4 años</p>
+              <p class="mascota__plan"><span class="icon icon--xs i-shield-check"></span>Plan Integral · San Roque</p>
+            </div>
+            <span class="icon icon--chevron i-chevron-right"></span>
+          </a>
+          <a class="tarjeta tarjeta--sombra tarjeta--enlace mascota" href="mascota.html">
+            <span class="mosaico mosaico--md mosaico--redondo mosaico--mascota"><span class="icon icon--xl i-paw"></span></span>
+            <div class="crecer">
+              <h3 class="mascota__nombre">Mía</h3>
+              <p class="texto-pequeno texto-sec">Husky siberiana · 2 años</p>
+              <p class="mascota__plan"><span class="icon icon--xs i-shield-check"></span>Sin plan de afiliación</p>
+            </div>
+            <span class="icon icon--chevron i-chevron-right"></span>
+          </a>
+        </div>
+
+        <div class="fila fila--entre">
+          <h3>Último registro médico</h3>
+          <a class="enlace" href="mascota.html">Ver historial completo →</a>
+        </div>
+        <a class="tarjeta tarjeta--enlace registro" href="mascota.html">
+          <span class="mosaico mosaico--sm"><span class="icon i-pill"></span></span>
+          <div>
+            <p class="texto-fuerte">Amoxicilina 250 mg · Foxy</p>
+            <p class="texto-pequeno texto-sec">1 tableta cada 12 horas · del 12 al 19 oct. · en curso</p>
+            <p class="registro__autor"><span class="icon icon--xs i-user"></span>Dra. Andrea Gómez · Clínica Veterinaria San Roque · 12 oct. 2026</p>
+          </div>
+        </a>
+        <a class="tarjeta tarjeta--enlace registro registro--vacuna" href="mascota.html">
+          <span class="mosaico mosaico--sm"><span class="icon i-syringe"></span></span>
+          <div>
+            <p class="texto-fuerte">Rabia · Foxy</p>
+            <p class="texto-pequeno texto-sec">Refuerzo anual · próximo refuerzo en marzo de 2027</p>
+            <p class="registro__autor"><span class="icon icon--xs i-user"></span>Dra. Andrea Gómez · 15 mar. 2026</p>
+          </div>
+        </a>
+      </div>
+
+      <aside class="pila" aria-label="Resumen">
+        <section class="tarjeta pila">
+          <h3>Afiliaciones</h3>
+          <div class="fila">
+            <span class="mosaico mosaico--sm mosaico--redondo mosaico--mascota"><span class="icon i-paw"></span></span>
+            <div class="crecer"><p class="texto-fuerte">Foxy</p><p class="texto-pequeno texto-sec">Plan Integral · San Roque</p></div>
+            <span class="estado estado--afiliada">Afiliada</span>
+          </div>
+          <div class="fila">
+            <span class="mosaico mosaico--sm mosaico--redondo mosaico--mascota"><span class="icon i-paw"></span></span>
+            <div class="crecer"><p class="texto-fuerte">Mía</p><p class="texto-pequeno texto-sec">Sin plan de afiliación</p></div>
+            <a class="enlace texto-pequeno" href="veterinarias.html">Ver planes</a>
+          </div>
+        </section>
+        <a class="tarjeta tarjeta--enlace fila" href="permisos.html">
+          <span class="mosaico mosaico--sm"><span class="icon i-lock"></span></span>
+          <div class="crecer"><p class="texto-fuerte">Permisos de acceso</p><p class="texto-pequeno texto-sec">1 veterinaria puede ver el historial de Foxy</p></div>
+          <span class="icon icon--chevron i-chevron-right texto-sec"></span>
+        </a>
+        <div class="destacado">
+          <h3>¿Cambiaste de veterinaria?</h3>
+          <p class="texto-pequeno">Autoriza a la nueva clínica y verá el historial de tu mascota desde la primera consulta.</p>
+        </div>
+      </aside>
+    </div>
+  </main>
+</body>
+</html>

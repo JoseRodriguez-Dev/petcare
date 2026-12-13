@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Solicitud enviada · PetCare</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Raleway:wght@600;700&display=swap">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/icons.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/pages.css">
+</head>
+<body>
+  <header class="barra">
+    <div class="barra__interior contenedor">
+      <a class="logo" href="panel.html"><span class="logo__marca" aria-hidden="true"><span class="icon icon--lg i-paw"></span></span>PetCare</a>
+      <nav class="nav" aria-label="Principal">
+        <a class="nav__enlace" href="panel.html">Inicio</a>
+        <a class="nav__enlace" href="veterinarias.html" aria-current="page">Veterinarias</a>
+        <a class="nav__enlace" href="mascota.html">Mis mascotas</a>
+      </nav>
+      <div class="barra__acciones">
+        <button class="boton-icono" type="button" aria-label="Notificaciones"><span class="icon icon--lg i-bell"></span></button>
+        <a class="usuario" href="../index.html" title="Cerrar sesión"><span class="avatar">LM</span>Laura Martínez<span class="icon icon--sm i-chevron-down texto-sec"></span></a>
+      </div>
+    </div>
+  </header>
+
+  <main class="app contenedor">
+    <section class="tarjeta confirmacion" aria-labelledby="titulo-confirmacion">
+      <span class="mosaico mosaico--lg mosaico--redondo mosaico--exito"><span class="icon icon--2xl i-check-circle"></span></span>
+      <h1 id="titulo-confirmacion">Solicitud enviada</h1>
+      <p class="texto-sec">La Clínica Veterinaria San Roque revisará la afiliación de Foxy al Plan Integral. Te avisaremos cuando sea aprobada.</p>
+      <span class="estado estado--pendiente">Pendiente de aprobación</span>
+      <dl class="resumen">
+        <div><dt>Mascota</dt><dd>Foxy</dd></div>
+        <div><dt>Plan</dt><dd>Plan Integral</dd></div>
+        <div><dt>Valor</dt><dd>$89.000 por mes</dd></div>
+        <div><dt>Fecha de solicitud</dt><dd>8 nov. 2026</dd></div>
+      </dl>
+      <div class="fila">
+        <a class="boton boton--texto" href="panel.html">Volver al inicio</a>
+        <a class="boton boton--primario" href="mascota.html">Ver perfil de Foxy</a>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

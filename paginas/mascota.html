@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Foxy · Historial médico · PetCare</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Raleway:wght@600;700&display=swap">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/icons.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/pages.css">
+</head>
+<body>
+  <header class="barra">
+    <div class="barra__interior contenedor">
+      <a class="logo" href="panel.html"><span class="logo__marca" aria-hidden="true"><span class="icon icon--lg i-paw"></span></span>PetCare</a>
+      <nav class="nav" aria-label="Principal">
+        <a class="nav__enlace" href="panel.html">Inicio</a>
+        <a class="nav__enlace" href="veterinarias.html">Veterinarias</a>
+        <a class="nav__enlace" href="mascota.html" aria-current="page">Mis mascotas</a>
+      </nav>
+      <div class="barra__acciones">
+        <button class="boton-icono" type="button" aria-label="Notificaciones"><span class="icon icon--lg i-bell"></span></button>
+        <a class="usuario" href="../index.html" title="Cerrar sesión"><span class="avatar">LM</span>Laura Martínez<span class="icon icon--sm i-chevron-down texto-sec"></span></a>
+      </div>
+    </div>
+  </header>
+
+  <main class="app contenedor pila pila--amplia">
+    <nav aria-label="Ruta"><ol class="migas"><li><a href="panel.html">Mis mascotas</a></li><li>Foxy</li></ol></nav>
+
+    <div class="rejilla-mascota">
+      <aside class="pila">
+        <section class="tarjeta perfil-mascota">
+          <span class="mosaico mosaico--lg mosaico--redondo mosaico--mascota"><span class="icon icon--2xl i-paw"></span></span>
+          <div>
+            <h1 class="h2">Foxy</h1>
+            <p class="texto-pequeno texto-sec">Perro criollo · Macho · 4 años</p>
+          </div>
+          <dl class="datos">
+            <div><dt>Especie</dt><dd>Perro</dd></div>
+            <div><dt>Raza</dt><dd>Criollo</dd></div>
+            <div><dt>Fecha de nacimiento</dt><dd>15/03/2022</dd></div>
+            <div><dt>Peso</dt><dd>12 kg</dd></div>
+          </dl>
+        </section>
+        <section class="tarjeta fila">
+          <span class="mosaico mosaico--sm"><span class="icon i-shield-check"></span></span>
+          <div class="crecer"><p class="texto-fuerte">Plan Integral</p><p class="texto-pequeno texto-sec">Clínica Veterinaria San Roque</p></div>
+          <span class="estado estado--afiliada">Afiliada</span>
+        </section>
+        <a class="tarjeta tarjeta--enlace fila" href="permisos.html">
+          <span class="mosaico mosaico--sm"><span class="icon i-lock"></span></span>
+          <div class="crecer"><p class="texto-fuerte">Permisos de acceso</p><p class="texto-pequeno texto-sec">Elige qué veterinarias ven el historial</p></div>
+          <span class="icon icon--chevron i-chevron-right texto-sec"></span>
+        </a>
+      </aside>
+
+      <section class="tarjeta pila historial" aria-labelledby="titulo-historial">
+        <div class="fila fila--entre fila--envuelve">
+          <h2 id="titulo-historial">Historial médico</h2>
+          <fieldset class="pestanas" aria-label="Tipo de registro">
+            <label class="pestana"><input class="sr-only" type="radio" name="tipo" id="ver-medicacion" checked>Medicación</label>
+            <label class="pestana"><input class="sr-only" type="radio" name="tipo" id="ver-procedimientos">Procedimientos</label>
+            <label class="pestana"><input class="sr-only" type="radio" name="tipo" id="ver-vacunas">Vacunas</label>
+          </fieldset>
+        </div>
+
+        <div class="historial__grupo historial__grupo--medicacion">
+          <h3 class="etiqueta historial__subtitulo">EN CURSO</h3>
+          <article class="tarjeta registro">
+            <span class="mosaico mosaico--sm"><span class="icon i-pill"></span></span>
+            <div><p class="texto-fuerte">Amoxicilina 250 mg</p><p class="texto-pequeno texto-sec">1 tableta cada 12 horas · del 12 al 19 oct.</p><p class="registro__autor"><span class="icon icon--xs i-user"></span>Dra. Andrea Gómez · Clínica Veterinaria San Roque · 12 oct. 2026</p></div>
+          </article>
+          <article class="tarjeta registro">
+            <span class="mosaico mosaico--sm"><span class="icon i-pill"></span></span>
+            <div><p class="texto-fuerte">Meloxicam 1,5 mg/ml</p><p class="texto-pequeno texto-sec">0,5 ml cada 24 horas con comida · del 12 al 15 oct.</p><p class="registro__autor"><span class="icon icon--xs i-user"></span>Dra. Andrea Gómez · Clínica Veterinaria San Roque · 12 oct. 2026</p></div>
+          </article>
+          <h3 class="etiqueta historial__subtitulo">FINALIZADOS</h3>
+          <article class="tarjeta registro">
+            <span class="mosaico mosaico--sm"><span class="icon i-pill"></span></span>
+            <div><p class="texto-fuerte">Prednisolona 5 mg</p><p class="texto-pequeno texto-sec">Media tableta diaria · del 2 al 9 ago.</p><p class="registro__autor"><span class="icon icon--xs i-user"></span>Dr. Julián Pardo · VetCare Suba · 2 ago. 2026</p></div>
+          </article>
+        </div>
+
+        <div class="historial__grupo historial__grupo--procedimientos">
+          <article class="tarjeta registro registro--procedimiento">
+            <span class="mosaico mosaico--sm"><span class="icon i-clipboard"></span></span>
+            <div><p class="texto-fuerte">Limpieza dental</p><p class="texto-pequeno texto-sec">Con anestesia general · sin complicaciones</p><p class="registro__autor"><span class="icon icon--xs i-user"></span>Dr. Julián Pardo · VetCare Suba · 2 sep. 2026</p></div>
+          </article>
+          <article class="tarjeta registro registro--procedimiento">
+            <span class="mosaico mosaico--sm"><span class="icon i-clipboard"></span></span>
+            <div><p class="texto-fuerte">Esterilización</p><p class="texto-pequeno texto-sec">Recuperación normal · retiro de puntos a los 10 días</p><p class="registro__autor"><span class="icon icon--xs i-user"></span>Dra. Andrea Gómez · Clínica Veterinaria San Roque · 20 jun. 2024</p></div>
+          </article>
+        </div>
+
+        <div class="historial__grupo historial__grupo--vacunas">
+          <article class="tarjeta registro registro--vacuna">
+            <span class="mosaico mosaico--sm"><span class="icon i-syringe"></span></span>
+            <div><p class="texto-fuerte">Rabia</p><p class="texto-pequeno texto-sec">Refuerzo anual · Lote R-2291 · próximo en marzo de 2027</p><p class="registro__autor"><span class="icon icon--xs i-user"></span>Dra. Andrea Gómez · Clínica Veterinaria San Roque · 15 mar. 2026</p></div>
+          </article>
+          <article class="tarjeta registro registro--vacuna">
+            <span class="mosaico mosaico--sm"><span class="icon i-syringe"></span></span>
+            <div><p class="texto-fuerte">Polivalente (moquillo, parvovirus, hepatitis)</p><p class="texto-pequeno texto-sec">Refuerzo anual · Lote P-8810</p><p class="registro__autor"><span class="icon icon--xs i-user"></span>Dra. Andrea Gómez · Clínica Veterinaria San Roque · 15 mar. 2026</p></div>
+          </article>
+        </div>
+
+        <p class="nota"><span class="icon icon--sm i-shield-check"></span>Cada registro guarda quién lo creó y cuándo. Las correcciones se agregan como una nueva anotación.</p>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

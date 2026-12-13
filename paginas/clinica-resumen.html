@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Resumen · Panel veterinaria · PetCare</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Raleway:wght@600;700&display=swap">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/icons.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/pages.css">
+</head>
+<body>
+  <div class="clinica">
+    <aside class="menu-lateral">
+      <a class="logo logo--inverso" href="clinica-resumen.html">
+        <span class="logo__marca" aria-hidden="true"><span class="icon icon--lg i-paw"></span></span>
+        <span class="menu-lateral__marca">PetCare<small>Panel veterinaria</small></span>
+      </a>
+      <nav aria-label="Panel veterinaria">
+        <a class="menu-lateral__enlace" href="clinica-resumen.html" aria-current="page"><span class="icon i-home"></span>Resumen</a>
+        <a class="menu-lateral__enlace" href="clinica-solicitudes.html"><span class="icon i-file-text"></span>Solicitudes<span class="contador">3</span></a>
+        <a class="menu-lateral__enlace" href="clinica-pacientes.html"><span class="icon i-users"></span>Pacientes</a>
+        <a class="menu-lateral__enlace" href="clinica-planes.html"><span class="icon i-shield-check"></span>Mis planes</a>
+      </nav>
+      <div class="menu-lateral__pie">
+        <div class="menu-lateral__usuario"><span class="avatar">AG</span><p>Dra. Andrea Gómez<small>Clínica San Roque</small></p></div>
+        <a class="menu-lateral__enlace" href="login.html"><span class="icon i-logout"></span>Cerrar sesión</a>
+      </div>
+    </aside>
+
+    <main class="clinica__contenido">
+      <div class="app__cabecera">
+        <div class="pila pila--apretada">
+          <p class="texto-pequeno texto-sec">Domingo, 8 de noviembre</p>
+          <h1>Hola, Dra. Andrea</h1>
+        </div>
+        <a class="boton boton--primario" href="clinica-pacientes.html"><span class="icon icon--sm i-search"></span>Buscar paciente</a>
+      </div>
+
+      <section class="indicadores" aria-label="Indicadores">
+        <a class="tarjeta tarjeta--enlace indicador" href="clinica-solicitudes.html"><p class="texto-pequeno texto-sec">Solicitudes pendientes</p><p class="indicador__valor indicador__valor--alerta">3</p><p class="texto-pequeno texto-sec">Requieren respuesta</p></a>
+        <a class="tarjeta tarjeta--enlace indicador" href="clinica-pacientes.html"><p class="texto-pequeno texto-sec">Mascotas afiliadas</p><p class="indicador__valor indicador__valor--exito">48</p><p class="texto-pequeno texto-sec">+6 este mes</p></a>
+        <a class="tarjeta tarjeta--enlace indicador" href="clinica-planes.html"><p class="texto-pequeno texto-sec">Planes activos</p><p class="indicador__valor indicador__valor--info">2</p><p class="texto-pequeno texto-sec">Básico e Integral</p></a>
+      </section>
+
+      <div class="rejilla-clinica">
+        <section class="pila" aria-labelledby="titulo-pendientes">
+          <div class="fila fila--entre">
+            <h2 class="h3" id="titulo-pendientes">Solicitudes por responder</h2>
+            <a class="enlace" href="clinica-solicitudes.html">Ver todas →</a>
+          </div>
+          <ul class="lista">
+          <li>
+            <span class="mosaico mosaico--sm mosaico--redondo mosaico--mascota"><span class="icon icon--sm i-paw"></span></span>
+            <div class="crecer"><p class="texto-fuerte">Foxy · Plan Integral</p><p class="texto-pequeno texto-sec">Perro criollo · Laura Martínez · 7 nov.</p></div>
+            <a class="boton boton--texto boton--compacto" href="clinica-solicitudes.html">Revisar</a>
+          </li>
+          <li>
+            <span class="mosaico mosaico--sm mosaico--redondo mosaico--mascota"><span class="icon icon--sm i-paw"></span></span>
+            <div class="crecer"><p class="texto-fuerte">Toby · Plan Básico</p><p class="texto-pequeno texto-sec">Beagle · Carlos Ruiz · 6 nov.</p></div>
+            <a class="boton boton--texto boton--compacto" href="clinica-solicitudes.html">Revisar</a>
+          </li>
+          <li>
+            <span class="mosaico mosaico--sm mosaico--redondo mosaico--mascota"><span class="icon icon--sm i-paw"></span></span>
+            <div class="crecer"><p class="texto-fuerte">Luna · Plan Integral</p><p class="texto-pequeno texto-sec">Gata mestiza · Sofía Herrera · 5 nov.</p></div>
+            <a class="boton boton--texto boton--compacto" href="clinica-solicitudes.html">Revisar</a>
+          </li>
+          </ul>
+        </section>
+
+        <section class="pila" aria-labelledby="titulo-actividad">
+          <h2 class="h3" id="titulo-actividad">Últimos registros</h2>
+          <a class="tarjeta tarjeta--enlace registro" href="clinica-registro.html">
+            <span class="mosaico mosaico--sm"><span class="icon i-pill"></span></span>
+            <div><p class="texto-fuerte">Amoxicilina 250 mg · Foxy</p><p class="texto-pequeno texto-sec">Cada 12 horas · 12 al 19 oct.</p><p class="registro__autor"><span class="icon icon--xs i-user"></span>Dra. Andrea Gómez · 12 oct.</p></div>
+          </a>
+          <a class="tarjeta tarjeta--enlace registro registro--vacuna" href="clinica-registro.html">
+            <span class="mosaico mosaico--sm"><span class="icon i-syringe"></span></span>
+            <div><p class="texto-fuerte">Polivalente · Max</p><p class="texto-pequeno texto-sec">Refuerzo anual · Lote P-8810</p><p class="registro__autor"><span class="icon icon--xs i-user"></span>Dr. Julián Pardo · 28 oct.</p></div>
+          </a>
+          <a class="tarjeta tarjeta--enlace registro registro--procedimiento" href="clinica-registro.html">
+            <span class="mosaico mosaico--sm"><span class="icon i-clipboard"></span></span>
+            <div><p class="texto-fuerte">Limpieza dental · Foxy</p><p class="texto-pequeno texto-sec">Con anestesia general · sin complicaciones</p><p class="registro__autor"><span class="icon icon--xs i-user"></span>Dr. Julián Pardo · 2 sep.</p></div>
+          </a>
+        </section>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

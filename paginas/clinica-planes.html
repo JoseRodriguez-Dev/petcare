@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mis planes · Panel veterinaria · PetCare</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Raleway:wght@600;700&display=swap">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/icons.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/pages.css">
+</head>
+<body>
+  <div class="clinica">
+    <aside class="menu-lateral">
+      <a class="logo logo--inverso" href="clinica-resumen.html">
+        <span class="logo__marca" aria-hidden="true"><span class="icon icon--lg i-paw"></span></span>
+        <span class="menu-lateral__marca">PetCare<small>Panel veterinaria</small></span>
+      </a>
+      <nav aria-label="Panel veterinaria">
+        <a class="menu-lateral__enlace" href="clinica-resumen.html"><span class="icon i-home"></span>Resumen</a>
+        <a class="menu-lateral__enlace" href="clinica-solicitudes.html"><span class="icon i-file-text"></span>Solicitudes<span class="contador">3</span></a>
+        <a class="menu-lateral__enlace" href="clinica-pacientes.html"><span class="icon i-users"></span>Pacientes</a>
+        <a class="menu-lateral__enlace" href="clinica-planes.html" aria-current="page"><span class="icon i-shield-check"></span>Mis planes</a>
+      </nav>
+      <div class="menu-lateral__pie">
+        <div class="menu-lateral__usuario"><span class="avatar">AG</span><p>Dra. Andrea Gómez<small>Clínica San Roque</small></p></div>
+        <a class="menu-lateral__enlace" href="login.html"><span class="icon i-logout"></span>Cerrar sesión</a>
+      </div>
+    </aside>
+
+    <main class="clinica__contenido">
+      <div class="app__cabecera">
+        <div class="pila pila--apretada">
+          <h1>Mis planes</h1>
+          <p class="texto-sec">Planes de afiliación que los dueños ven en el perfil de la clínica.</p>
+        </div>
+        <a class="boton boton--secundario" href="#nuevo-plan"><span class="icon icon--sm i-plus"></span>Crear plan</a>
+      </div>
+
+      <div class="rejilla-clinica">
+        <div class="rejilla-2">
+          <article class="tarjeta tarjeta--sombra plan">
+            <div class="plan__cabecera">
+              <div class="crecer"><h2 class="h3">Plan Básico</h2><p class="texto-pequeno texto-sec">Controles y vacunas al día</p></div>
+              <p class="plan__valor"><span class="plan__precio">$45.000</span><span class="texto-pequeno texto-sec">por mes</span></p>
+            </div>
+            <ul class="plan__coberturas">
+              <li><span class="icon i-check-circle"></span>2 consultas generales al año</li>
+              <li><span class="icon i-check-circle"></span>Esquema de vacunación</li>
+              <li><span class="icon i-check-circle"></span>10 % en medicamentos</li>
+            </ul>
+            <div class="fila permiso">
+              <span class="estado estado--afiliada">21 afiliadas</span>
+              <p class="crecer texto-pequeno texto-sec"><span class="permiso__estado--activo">Visible para los dueños</span><span class="permiso__estado--inactivo">Oculto para los dueños</span></p>
+              <label class="interruptor"><input type="checkbox" role="switch" aria-label="Publicar Plan Básico" checked></label>
+            </div>
+          </article>
+          <article class="tarjeta tarjeta--sombra plan">
+            <div class="plan__cabecera">
+              <div class="crecer"><h2 class="h3">Plan Integral</h2><p class="texto-pequeno texto-sec">Cobertura completa para tu mascota</p></div>
+              <p class="plan__valor"><span class="plan__precio">$89.000</span><span class="texto-pequeno texto-sec">por mes</span></p>
+            </div>
+            <ul class="plan__coberturas">
+              <li><span class="icon i-check-circle"></span>4 consultas al año y urgencias</li>
+              <li><span class="icon i-check-circle"></span>Vacunas y desparasitación</li>
+              <li><span class="icon i-check-circle"></span>20 % en cirugías y laboratorio</li>
+            </ul>
+            <div class="fila permiso">
+              <span class="estado estado--afiliada">27 afiliadas</span>
+              <p class="crecer texto-pequeno texto-sec"><span class="permiso__estado--activo">Visible para los dueños</span><span class="permiso__estado--inactivo">Oculto para los dueños</span></p>
+              <label class="interruptor"><input type="checkbox" role="switch" aria-label="Publicar Plan Integral" checked></label>
+            </div>
+          </article>
+        </div>
+
+        <form class="tarjeta pila nuevo-plan" id="nuevo-plan" action="clinica-planes.html">
+          <h2 class="h3">Nuevo plan</h2>
+          <label class="campo"><span class="campo__etiqueta">Nombre del plan</span><input class="campo__control" name="nombre" placeholder="Ej. Plan Cachorro" required></label>
+          <label class="campo"><span class="campo__etiqueta">Precio mensual (COP)</span><input class="campo__control" type="number" name="precio" min="0" step="1000" placeholder="Ej. 39000" required></label>
+          <fieldset class="pila pila--media">
+            <legend class="campo__etiqueta">Coberturas</legend>
+            <label class="casilla texto-pequeno"><input type="checkbox" name="cobertura" value="consultas" checked>Consultas generales</label>
+            <label class="casilla texto-pequeno"><input type="checkbox" name="cobertura" value="vacunas" checked>Vacunación</label>
+            <label class="casilla texto-pequeno"><input type="checkbox" name="cobertura" value="urgencias">Urgencias 24 h</label>
+            <label class="casilla texto-pequeno"><input type="checkbox" name="cobertura" value="descuentos">Descuento en medicamentos</label>
+          </fieldset>
+          <div class="fila fila--fin">
+            <button class="boton boton--texto" type="reset">Limpiar</button>
+            <button class="boton boton--primario" type="submit">Publicar plan</button>
+          </div>
+        </form>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
