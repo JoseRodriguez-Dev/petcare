@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1">
+  <title>Nueva consulta · Panel veterinaria · PetCare</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Raleway:wght@600;700&display=swap">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/icons.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/pages.css">
+</head>
+<body>
+  <div class="clinica">
+    <aside class="menu-lateral">
+      <a class="logo logo--inverso" href="clinica-resumen.html">
+        <span class="logo__marca" aria-hidden="true"><span class="icon icon--lg i-paw"></span></span>
+        <span class="menu-lateral__marca">PetCare<small>Panel veterinaria</small></span>
+      </a>
+      <nav aria-label="Panel veterinaria">
+        <a class="menu-lateral__enlace" href="clinica-resumen.html"><span class="icon i-home"></span>Resumen</a>
+        <a class="menu-lateral__enlace" href="clinica-solicitudes.html"><span class="icon i-file-text"></span>Solicitudes<span class="contador">3</span></a>
+        <a class="menu-lateral__enlace" href="clinica-pacientes.html" aria-current="page"><span class="icon i-users"></span>Pacientes</a>
+        <a class="menu-lateral__enlace" href="clinica-planes.html"><span class="icon i-shield-check"></span>Mis planes</a>
+      </nav>
+      <div class="menu-lateral__pie">
+        <div class="menu-lateral__usuario"><img class="avatar" src="../assets/fotos/andrea.jpg" alt=""><p>Dra. Andrea Gómez<small>Clínica San Roque</small></p></div>
+        <a class="menu-lateral__enlace" href="login.html"><span class="icon i-logout"></span>Cerrar sesión</a>
+      </div>
+    </aside>
+
+    <main class="clinica__contenido">
+      <span class="ancla" id="foxy"></span><span class="ancla" id="max"></span><span class="ancla" id="rocky"></span><span class="ancla" id="nala"></span><span class="ancla" id="simba"></span>
+      <nav aria-label="Ruta"><ol class="migas"><li><a href="clinica-pacientes.html">Pacientes</a></li><li>Nueva consulta</li></ol></nav>
+      <div class="app__cabecera">
+        <div class="pila pila--apretada">
+          <h1>Nueva consulta</h1>
+          <p class="texto-sec">Lunes, 9 de noviembre de 2026 · Consultorio 1</p>
+        </div>
+      </div>
+
+      <form class="consulta" action="clinica-consulta-guardada.html">
+        <div class="pila pila--amplia">
+          <section class="tarjeta consulta__seccion" aria-labelledby="sec-motivo">
+            <h2 class="h3" id="sec-motivo"><span class="consulta__numero">1</span>Motivo de consulta</h2>
+            <div class="campo--doble">
+              <label class="campo"><span class="campo__etiqueta">Tipo de consulta</span><select class="campo__control"><option>Control</option><option>Primera vez</option><option>Urgencia</option><option>Vacunación</option><option>Seguimiento</option></select></label>
+              <label class="campo"><span class="campo__etiqueta">Motivo</span><input class="campo__control" placeholder="Rascado constante en el oído" required></label>
+            </div>
+            <label class="campo"><span class="campo__etiqueta">Anamnesis</span><textarea class="campo__control" rows="3" placeholder="Qué cuenta el dueño: desde cuándo, apetito, comportamiento, tratamientos previos"></textarea></label>
+          </section>
+
+          <section class="tarjeta consulta__seccion" aria-labelledby="sec-examen">
+            <h2 class="h3" id="sec-examen"><span class="consulta__numero">2</span>Examen físico</h2>
+            <div class="campo--cuadruple">
+              <label class="campo"><span class="campo__etiqueta">Peso (kg)</span><input class="campo__control" type="number" min="0" step="0.1" placeholder="12,0" required></label>
+              <label class="campo"><span class="campo__etiqueta">Temperatura (°C)</span><input class="campo__control" type="number" min="30" max="45" step="0.1" placeholder="38,5" required></label>
+              <label class="campo"><span class="campo__etiqueta">Frec. cardiaca (lpm)</span><input class="campo__control" type="number" min="0" placeholder="96"></label>
+              <label class="campo"><span class="campo__etiqueta">Frec. respiratoria (rpm)</span><input class="campo__control" type="number" min="0" placeholder="24"></label>
+            </div>
+            <div class="campo--triple">
+              <label class="campo"><span class="campo__etiqueta">Mucosas</span><select class="campo__control"><option>Rosadas</option><option>Pálidas</option><option>Congestivas</option><option>Ictéricas</option><option>Cianóticas</option></select></label>
+              <label class="campo"><span class="campo__etiqueta">Hidratación</span><select class="campo__control"><option>Normal</option><option>Deshidratación leve</option><option>Deshidratación moderada</option><option>Deshidratación grave</option></select></label>
+              <label class="campo"><span class="campo__etiqueta">Condición corporal</span><select class="campo__control"><option>1 · Muy delgado</option><option>2 · Delgado</option><option selected>3 · Ideal</option><option>4 · Sobrepeso</option><option>5 · Obeso</option></select></label>
+            </div>
+            <label class="campo"><span class="campo__etiqueta">Hallazgos</span><textarea class="campo__control" rows="3" placeholder="Conducto auditivo derecho enrojecido, con secreción y mal olor"></textarea></label>
+          </section>
+
+          <section class="tarjeta consulta__seccion" aria-labelledby="sec-diagnostico">
+            <h2 class="h3" id="sec-diagnostico"><span class="consulta__numero">3</span>Diagnóstico</h2>
+            <div class="campo--doble">
+              <label class="campo"><span class="campo__etiqueta">Diagnóstico presuntivo</span><input class="campo__control" placeholder="Otitis externa" required></label>
+              <label class="campo"><span class="campo__etiqueta">Diagnóstico definitivo</span><input class="campo__control" placeholder="Pendiente de resultados"></label>
+            </div>
+            <fieldset class="pila pila--media">
+              <legend class="campo__etiqueta">Exámenes solicitados</legend>
+              <div class="pestanas">
+                <label class="pestana"><input class="sr-only" type="checkbox" value="Hemograma">Hemograma</label>
+                <label class="pestana"><input class="sr-only" type="checkbox" value="Química sanguínea">Química sanguínea</label>
+                <label class="pestana"><input class="sr-only" type="checkbox" value="Uroanálisis">Uroanálisis</label>
+                <label class="pestana"><input class="sr-only" type="checkbox" value="Radiografía">Radiografía</label>
+                <label class="pestana"><input class="sr-only" type="checkbox" value="Ecografía">Ecografía</label>
+                <label class="pestana"><input class="sr-only" type="checkbox" value="Citología">Citología</label>
+              </div>
+            </fieldset>
+          </section>
+
+          <section class="tarjeta consulta__seccion" aria-labelledby="sec-tratamiento">
+            <h2 class="h3" id="sec-tratamiento"><span class="consulta__numero">4</span>Tratamiento</h2>
+              <div class="consulta__medicamento">
+                <label class="campo"><span class="campo__etiqueta">Medicamento 1</span><input class="campo__control" placeholder="Amoxicilina"></label>
+                <label class="campo"><span class="campo__etiqueta">Dosis</span><input class="campo__control" placeholder="250 mg"></label>
+                <label class="campo"><span class="campo__etiqueta">Frecuencia</span><select class="campo__control"><option>Cada 8 horas</option><option selected>Cada 12 horas</option><option>Cada 24 horas</option><option>Dosis única</option></select></label>
+                <label class="campo"><span class="campo__etiqueta">Duración</span><input class="campo__control" placeholder="7 días"></label>
+              </div>
+              <div class="consulta__medicamento">
+                <label class="campo"><span class="campo__etiqueta">Medicamento 2</span><input class="campo__control" placeholder="Meloxicam"></label>
+                <label class="campo"><span class="campo__etiqueta">Dosis</span><input class="campo__control" placeholder="0,5 ml"></label>
+                <label class="campo"><span class="campo__etiqueta">Frecuencia</span><select class="campo__control"><option>Cada 8 horas</option><option selected>Cada 12 horas</option><option>Cada 24 horas</option><option>Dosis única</option></select></label>
+                <label class="campo"><span class="campo__etiqueta">Duración</span><input class="campo__control" placeholder="3 días"></label>
+              </div>
+            <div class="campo--doble">
+              <label class="campo"><span class="campo__etiqueta">Procedimiento realizado</span><input class="campo__control" placeholder="Limpieza de oído"></label>
+              <label class="campo"><span class="campo__etiqueta">Vacuna aplicada</span><select class="campo__control"><option>Ninguna</option><option>Rabia</option><option>Polivalente</option><option>Triple felina</option><option>Leucemia felina</option></select></label>
+            </div>
+          </section>
+
+          <section class="tarjeta consulta__seccion" aria-labelledby="sec-control">
+            <h2 class="h3" id="sec-control"><span class="consulta__numero">5</span>Indicaciones y próximo control</h2>
+            <label class="campo"><span class="campo__etiqueta">Indicaciones para el dueño</span><textarea class="campo__control" rows="3" placeholder="Limpiar el oído cada 2 días y evitar que se moje"></textarea></label>
+            <div class="campo--doble">
+              <label class="campo"><span class="campo__etiqueta">Próximo control</span><input class="campo__control" type="date" value="2026-11-23"></label>
+              <label class="casilla texto-pequeno consulta__compartir"><input type="checkbox" checked>Mostrar estas indicaciones al dueño en PetCare</label>
+            </div>
+          </section>
+        </div>
+
+        <aside class="consulta__lateral">
+          <div class="tarjeta pila">
+            <p class="etiqueta texto-sec">PACIENTE</p>
+            <div class="consulta__paciente consulta__paciente--foxy">
+              <img class="mosaico mosaico--lg mosaico--redondo mosaico--foto" src="../assets/fotos/foxy.jpg" alt="">
+              <div class="pila pila--apretada">
+                <p class="h3">Foxy</p>
+                <p class="texto-pequeno texto-sec">Perro criollo · 4 años · 12 kg</p>
+                <p class="texto-pequeno texto-sec">Dueño: Laura Martínez</p>
+                <div class="chips"><span class="estado estado--info">Sin alergias conocidas</span></div>
+                <a class="enlace texto-pequeno" href="clinica-registro.html#foxy">Ver historia clínica</a>
+              </div>
+            </div>
+            <div class="consulta__paciente consulta__paciente--max">
+              <img class="mosaico mosaico--lg mosaico--redondo mosaico--foto" src="../assets/fotos/max.jpg" alt="">
+              <div class="pila pila--apretada">
+                <p class="h3">Max</p>
+                <p class="texto-pequeno texto-sec">Labrador · 8 años · 34 kg</p>
+                <p class="texto-pequeno texto-sec">Dueño: Andrés Gil</p>
+                <div class="chips"><span class="estado estado--rechazada">Alergia a la dipirona</span></div>
+                <a class="enlace texto-pequeno" href="clinica-registro.html#max">Ver historia clínica</a>
+              </div>
+            </div>
+            <div class="consulta__paciente consulta__paciente--rocky">
+              <img class="mosaico mosaico--lg mosaico--redondo mosaico--foto" src="../assets/fotos/rocky.jpg" alt="">
+              <div class="pila pila--apretada">
+                <p class="h3">Rocky</p>
+                <p class="texto-pequeno texto-sec">Bulldog francés · 5 años · 13 kg</p>
+                <p class="texto-pequeno texto-sec">Dueño: Diana Castro</p>
+                <div class="chips"><span class="estado estado--info">Sin alergias conocidas</span></div>
+                <a class="enlace texto-pequeno" href="clinica-registro.html#rocky">Ver historia clínica</a>
+              </div>
+            </div>
+            <div class="consulta__paciente consulta__paciente--nala">
+              <img class="mosaico mosaico--lg mosaico--redondo mosaico--foto" src="../assets/fotos/nala.jpg" alt="">
+              <div class="pila pila--apretada">
+                <p class="h3">Nala</p>
+                <p class="texto-pequeno texto-sec">Gata siamés · 2 años · 3,8 kg</p>
+                <p class="texto-pequeno texto-sec">Dueño: Jorge Pineda</p>
+                <div class="chips"><span class="estado estado--info">Sin alergias conocidas</span></div>
+                <a class="enlace texto-pequeno" href="clinica-registro.html#nala">Ver historia clínica</a>
+              </div>
+            </div>
+            <div class="consulta__paciente consulta__paciente--simba">
+              <img class="mosaico mosaico--lg mosaico--redondo mosaico--foto" src="../assets/fotos/simba.jpg" alt="">
+              <div class="pila pila--apretada">
+                <p class="h3">Simba</p>
+                <p class="texto-pequeno texto-sec">Golden retriever · 7 años · 31 kg</p>
+                <p class="texto-pequeno texto-sec">Dueño: Marta León</p>
+                <div class="chips"><span class="estado estado--rechazada">Alergia alimentaria al pollo</span></div>
+                <a class="enlace texto-pequeno" href="clinica-registro.html#simba">Ver historia clínica</a>
+              </div>
+            </div>
+            <dl class="resumen">
+              <div><dt>Profesional</dt><dd>Dra. Andrea Gómez</dd></div>
+              <div><dt>Fecha</dt><dd>9 nov. 2026</dd></div>
+            </dl>
+            <p class="nota"><span class="icon icon--sm i-clock"></span>La consulta quedará firmada a tu nombre con fecha y hora. No se podrá borrar, solo corregir con una nueva anotación.</p>
+            <button class="boton boton--primario boton--bloque" type="submit">Guardar consulta</button>
+            <a class="boton boton--texto boton--bloque" href="clinica-pacientes.html">Cancelar</a>
+          </div>
+        </aside>
+      </form>
+    </main>
+  </div>
+</body>
+</html>

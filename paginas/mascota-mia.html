@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mía · Historial médico · PetCare</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Raleway:wght@600;700&display=swap">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/icons.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/pages.css">
+</head>
+<body>
+  <header class="barra">
+    <div class="barra__interior contenedor">
+      <a class="logo" href="panel.html"><span class="logo__marca" aria-hidden="true"><span class="icon icon--lg i-paw"></span></span>PetCare</a>
+      <nav class="nav" aria-label="Principal">
+        <a class="nav__enlace" href="panel.html">Inicio</a>
+        <a class="nav__enlace" href="veterinarias.html">Veterinarias</a>
+        <a class="nav__enlace" href="mascota.html" aria-current="page">Mis mascotas</a>
+      </nav>
+      <div class="barra__acciones">
+        <button class="boton-icono" type="button" aria-label="Notificaciones"><span class="icon icon--lg i-bell"></span></button>
+        <a class="usuario" href="../index.html" title="Cerrar sesión"><img class="avatar" src="../assets/fotos/laura.jpg" alt="">Laura Martínez<span class="icon icon--sm i-chevron-down texto-sec"></span></a>
+      </div>
+    </div>
+  </header>
+
+  <main class="app contenedor pila pila--amplia">
+    <nav aria-label="Ruta"><ol class="migas"><li><a href="panel.html">Mis mascotas</a></li><li>Mía</li></ol></nav>
+
+    <div class="rejilla-mascota">
+      <aside class="pila">
+        <section class="tarjeta perfil-mascota">
+          <img class="mosaico mosaico--lg mosaico--redondo mosaico--foto" src="../assets/fotos/mia.jpg" alt="">
+          <div>
+            <h1 class="h2">Mía</h1>
+            <p class="texto-pequeno texto-sec">Husky siberiana · Hembra · 2 años</p>
+          </div>
+          <dl class="datos">
+            <div><dt>Especie</dt><dd>Perro</dd></div>
+            <div><dt>Raza</dt><dd>Husky siberiano</dd></div>
+            <div><dt>Fecha de nacimiento</dt><dd>10/01/2024</dd></div>
+            <div><dt>Peso</dt><dd>19 kg</dd></div>
+          </dl>
+        </section>
+        <a class="tarjeta tarjeta--enlace fila" href="veterinarias.html">
+          <span class="mosaico mosaico--sm"><span class="icon i-shield-check"></span></span>
+          <div class="crecer"><p class="texto-fuerte">Sin plan de afiliación</p><p class="texto-pequeno texto-sec">Compara los planes de las clínicas cercanas</p></div>
+          <span class="icon icon--chevron i-chevron-right texto-sec"></span>
+        </a>
+        <a class="tarjeta tarjeta--enlace fila" href="permisos.html">
+          <span class="mosaico mosaico--sm"><span class="icon i-lock"></span></span>
+          <div class="crecer"><p class="texto-fuerte">Permisos de acceso</p><p class="texto-pequeno texto-sec">Elige qué veterinarias ven el historial</p></div>
+          <span class="icon icon--chevron i-chevron-right texto-sec"></span>
+        </a>
+      </aside>
+
+      <section class="tarjeta pila historial" aria-labelledby="titulo-historial">
+        <div class="fila fila--entre fila--envuelve">
+          <h2 id="titulo-historial">Historial médico</h2>
+          <fieldset class="pestanas" aria-label="Tipo de registro">
+            <label class="pestana"><input class="sr-only" type="radio" name="tipo" id="ver-medicacion" checked>Medicación</label>
+            <label class="pestana"><input class="sr-only" type="radio" name="tipo" id="ver-procedimientos">Procedimientos</label>
+            <label class="pestana"><input class="sr-only" type="radio" name="tipo" id="ver-vacunas">Vacunas</label>
+          </fieldset>
+        </div>
+
+        <div class="historial__grupo historial__grupo--medicacion">
+          <p class="vacio texto-sec">Mía no tiene medicación registrada.</p>
+        </div>
+
+        <div class="historial__grupo historial__grupo--procedimientos">
+          <article class="tarjeta registro registro--procedimiento">
+            <span class="mosaico mosaico--sm"><span class="icon i-clipboard"></span></span>
+            <div><p class="texto-fuerte">Desparasitación interna</p><p class="texto-pequeno texto-sec">Dosis única según peso · repetir en julio de 2026</p><p class="registro__autor"><span class="icon icon--xs i-user"></span>Dr. Julián Pardo · VetCare Suba · 10 ene. 2026</p></div>
+          </article>
+        </div>
+
+        <div class="historial__grupo historial__grupo--vacunas">
+          <article class="tarjeta registro registro--vacuna">
+            <span class="mosaico mosaico--sm"><span class="icon i-syringe"></span></span>
+            <div><p class="texto-fuerte">Polivalente (moquillo, parvovirus, hepatitis)</p><p class="texto-pequeno texto-sec">Refuerzo anual · Lote P-9034 · próximo en enero de 2027</p><p class="registro__autor"><span class="icon icon--xs i-user"></span>Dr. Julián Pardo · VetCare Suba · 10 ene. 2026</p></div>
+          </article>
+          <article class="tarjeta registro registro--vacuna">
+            <span class="mosaico mosaico--sm"><span class="icon i-syringe"></span></span>
+            <div><p class="texto-fuerte">Rabia</p><p class="texto-pequeno texto-sec">Refuerzo anual · Lote R-2310 · próximo en enero de 2027</p><p class="registro__autor"><span class="icon icon--xs i-user"></span>Dr. Julián Pardo · VetCare Suba · 10 ene. 2026</p></div>
+          </article>
+        </div>
+
+        <p class="nota"><span class="icon icon--sm i-shield-check"></span>Cada registro guarda quién lo creó y cuándo. Las correcciones se agregan como una nueva anotación.</p>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

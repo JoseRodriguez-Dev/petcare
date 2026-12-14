@@ -1,0 +1,11 @@
+PETCARE - USUARIOS DE DEMOSTRACIÓN
+
+Dueño de mascota  
+  Nombre:      Laura Martínez
+  Correo:      laura.martinez@petcare.co
+  Contraseña:  Foxy2026
+
+Veterinaria   
+  Nombre:      Dra. Andrea Gómez
+  Correo:      andrea.gomez@sanroque.vet
+  Contraseña:  SanRoque2026

@@ -299,6 +299,30 @@
   animation: aparecer 500ms var(--curva) both;
 }
 
+.login:has(#rol-dueno:checked) .login__form--veterinaria,
+.login:has(#rol-veterinaria:checked) .login__form--dueno {
+  display: none;
+}
+
+.login__form {
+  --espacio: 18px;
+}
+
+.campo__error {
+  display: none;
+  color: var(--color-error);
+  font-size: 0.875rem;
+  line-height: 1.43;
+}
+
+.campo:has(:user-invalid) .campo__control {
+  border-color: var(--color-error);
+}
+
+.campo:has(:user-invalid) .campo__error {
+  display: block;
+}
+
 .formulario--ancho {
   --ancho-formulario: 520px;
 }
@@ -361,6 +385,259 @@
   border-radius: var(--radio-md);
   background: var(--color-primario);
   color: var(--color-inverso);
+}
+
+/* ---------- Panel del dueño: carné digital ---------- */
+
+.mis-mascotas:has(#ver-foxy:checked) [data-mascota="mia"],
+.mis-mascotas:has(#ver-mia:checked) [data-mascota="foxy"] {
+  display: none;
+}
+
+.selector-mascota {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.selector-mascota__opcion {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 5px 18px 5px 5px;
+  border: 1px solid var(--color-borde);
+  border-radius: var(--radio-full);
+  background: var(--color-tarjeta);
+  font: 600 1rem/1.5 var(--fuente-titulo);
+  color: var(--color-texto-sec);
+  cursor: pointer;
+  transition: var(--transicion);
+  transition-property: border-color, background-color, color;
+}
+
+.selector-mascota__opcion img {
+  inline-size: 36px;
+  block-size: 36px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.selector-mascota__opcion:hover {
+  border-color: var(--color-primario);
+}
+
+.selector-mascota__opcion:has(:checked) {
+  border-color: var(--color-primario);
+  background: var(--color-primario-claro);
+  color: var(--color-primario-oscuro);
+}
+
+.selector-mascota__opcion:has(:focus-visible) {
+  outline: 3px solid var(--color-acento);
+  outline-offset: 2px;
+}
+
+.carne {
+  overflow: hidden;
+  border: 1px solid var(--color-borde);
+  border-radius: var(--radio-lg);
+  background: var(--color-tarjeta);
+  box-shadow: var(--sombra-tarjeta);
+  animation: aparecer 400ms var(--curva) both;
+}
+
+.carne__franja {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 24px;
+  background: var(--color-primario-oscuro);
+  color: var(--color-inverso);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.carne__cuerpo {
+  display: grid;
+  grid-template-columns: 148px minmax(0, 1fr);
+  gap: 12px 24px;
+  align-items: end;
+  padding: 24px;
+}
+
+.carne__foto {
+  grid-row: span 2;
+  inline-size: 148px;
+  block-size: 148px;
+  border-radius: var(--radio-md);
+  object-fit: cover;
+}
+
+.carne__nombre {
+  font: 700 2rem/1.2 var(--fuente-titulo);
+}
+
+.carne__datos {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px 24px;
+}
+
+.carne__datos dt {
+  color: var(--color-texto-sec);
+  font-size: 0.75rem;
+}
+
+.carne__datos dd {
+  margin: 0;
+  font-weight: 600;
+}
+
+.carne__avisos {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0 24px 24px;
+}
+
+.aviso {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 12px 14px;
+  border-radius: var(--radio-sm);
+  background: var(--color-primario-claro);
+  color: var(--color-primario-oscuro);
+  font-size: 0.875rem;
+  line-height: 1.43;
+}
+
+.aviso strong {
+  display: block;
+}
+
+.aviso--exito {
+  background: var(--color-exito-claro);
+  color: var(--color-exito);
+}
+
+.aviso--alerta {
+  background: var(--color-alerta-claro);
+  color: var(--color-alerta);
+}
+
+.carne__acciones {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 16px;
+  padding: 16px 24px;
+  border-block-start: 1px solid var(--color-borde);
+}
+
+.linea-tiempo {
+  display: grid;
+  border-inline-start: 2px solid var(--color-borde);
+  margin-inline-start: 44px;
+}
+
+.linea-tiempo li {
+  position: relative;
+  display: flex;
+  gap: 16px;
+  padding: 0 0 20px 20px;
+}
+
+.linea-tiempo li:last-child {
+  padding-block-end: 0;
+}
+
+.linea-tiempo li::before {
+  content: "";
+  position: absolute;
+  inset: 6px auto auto -7px;
+  inline-size: 12px;
+  block-size: 12px;
+  border: 2px solid var(--color-primario);
+  border-radius: 50%;
+  background: var(--color-fondo);
+}
+
+.linea-tiempo__fecha {
+  position: absolute;
+  inset: 2px auto auto -68px;
+  inline-size: 52px;
+  color: var(--color-texto-sec);
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-align: end;
+}
+
+.recordatorios {
+  display: grid;
+  gap: 14px;
+}
+
+.recordatorios li {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.recordatorios__fecha {
+  flex: none;
+  inline-size: 76px;
+  padding: 6px 0;
+  border-radius: var(--radio-sm);
+  background: var(--color-primario-claro);
+  color: var(--color-primario-oscuro);
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-align: center;
+}
+
+.recordatorios small {
+  display: block;
+  color: var(--color-texto-sec);
+  font-size: 0.875rem;
+}
+
+/* ---------- Panel de la veterinaria: agenda ---------- */
+
+.agenda__hora {
+  flex: none;
+  inline-size: 84px;
+  font-weight: 700;
+  color: var(--color-primario-oscuro);
+}
+
+.agenda__cita--atendida {
+  background: var(--color-fondo);
+}
+
+.agenda__cita--atendida :is(.agenda__hora, .texto-fuerte) {
+  color: var(--color-texto-sec);
+}
+
+.agenda > li:first-child {
+  border-start-start-radius: var(--radio-md);
+  border-start-end-radius: var(--radio-md);
+}
+
+.acceso-rapido {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 6px;
+  margin-inline: -6px;
+  border-radius: var(--radio-sm);
+  font-weight: 600;
+  transition: background-color var(--transicion);
+}
+
+.acceso-rapido:hover {
+  background: var(--color-primario-claro);
 }
 
 .estrecho {
@@ -540,6 +817,15 @@
   --tam: 88px;
   border-radius: 20px;
   background: var(--color-acento-claro);
+}
+
+.ficha .mosaico--foto {
+  inline-size: 240px;
+  block-size: 150px;
+}
+
+.vet .mosaico--foto {
+  --tam: 64px;
 }
 
 .rejilla-perfil {
@@ -821,19 +1107,224 @@
   align-items: start;
 }
 
-.registro-clinico__panel {
-  display: none;
-  gap: 16px;
+/* ---------- Historia clínica ---------- */
+
+.historia {
+  display: grid;
+  gap: 20px;
+  align-content: start;
 }
 
-.registro-clinico:has(#tipo-medicacion:checked) .registro-clinico__panel--medicacion,
-.registro-clinico:has(#tipo-procedimiento:checked) .registro-clinico__panel--procedimiento,
-.registro-clinico:has(#tipo-vacuna:checked) .registro-clinico__panel--vacuna {
+.hc,
+.hc__panel {
+  display: none;
+}
+
+.historia:has(#foxy:target) .hc--foxy,
+.historia:has(#max:target) .hc--max,
+.historia:has(#rocky:target) .hc--rocky,
+.historia:has(#nala:target) .hc--nala,
+.historia:has(#simba:target) .hc--simba,
+.historia:not(:has(.ancla:target)) .hc--foxy {
+  display: grid;
+  gap: 20px;
+}
+
+.hc:has(.hc__tab-resumen:checked) .hc__panel--resumen,
+.hc:has(.hc__tab-consultas:checked) .hc__panel--consultas,
+.hc:has(.hc__tab-medicacion:checked) .hc__panel--medicacion,
+.hc:has(.hc__tab-procedimientos:checked) .hc__panel--procedimientos,
+.hc:has(.hc__tab-vacunas:checked) .hc__panel--vacunas {
   display: grid;
 }
 
+.hc__cabecera {
+  display: grid;
+  grid-template-columns: 112px minmax(0, 1fr) auto;
+  gap: 24px;
+  align-items: center;
+  border-block-start: 4px solid var(--color-primario);
+}
+
+.hc__foto {
+  inline-size: 112px;
+  block-size: 112px;
+  border-radius: var(--radio-md);
+  object-fit: cover;
+}
+
+.hc__numero {
+  padding: 2px 10px;
+  border: 1px solid var(--color-borde);
+  border-radius: var(--radio-sm);
+  color: var(--color-texto-sec);
+  font-size: 0.875rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.hc__dueno {
+  display: grid;
+  gap: 4px;
+  justify-items: start;
+  padding-inline-start: 24px;
+  border-inline-start: 1px solid var(--color-borde);
+}
+
+.hc__dueno .boton {
+  margin-block-start: 8px;
+}
+
+.hc__datos {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.hc__datos dt,
+.signos dt {
+  color: var(--color-texto-sec);
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.hc__datos dd {
+  margin: 0;
+  font-weight: 600;
+}
+
+.signos {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.signos div {
+  padding: 12px;
+  border-radius: var(--radio-sm);
+  background: var(--color-fondo);
+}
+
+.signos dd {
+  margin: 0;
+  font: 700 1.25rem/1.4 var(--fuente-titulo);
+  color: var(--color-primario-oscuro);
+}
+
+.hc__pendientes {
+  display: grid;
+  gap: 12px;
+}
+
+.hc__pendientes li {
+  display: grid;
+  gap: 4px;
+  justify-items: start;
+}
+
+.hc__panel--consultas .linea-tiempo {
+  margin-inline-start: 72px;
+}
+
+.hc__panel--consultas .linea-tiempo__fecha {
+  inset-inline-start: -96px;
+  inline-size: 80px;
+}
+
+/* ---------- Nueva consulta ---------- */
+
+.consulta {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 320px;
+  gap: 24px;
+  align-items: start;
+}
+
+.consulta__seccion {
+  display: grid;
+  gap: 16px;
+}
+
+.consulta__seccion h2 {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.consulta__numero {
+  display: grid;
+  place-items: center;
+  inline-size: 32px;
+  block-size: 32px;
+  border-radius: 50%;
+  background: var(--color-primario);
+  color: var(--color-inverso);
+  font-size: 0.875rem;
+}
+
+.campo--triple,
+.campo--cuadruple,
+.consulta__medicamento {
+  display: grid;
+  gap: 16px;
+}
+
+.campo--triple {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.campo--cuadruple {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  align-items: end;
+}
+
+.consulta__medicamento {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  padding: 16px;
+  border-radius: var(--radio-sm);
+  background: var(--color-fondo);
+}
+
+textarea.campo__control {
+  block-size: auto;
+  padding-block: 12px;
+  resize: vertical;
+}
+
+.consulta__compartir {
+  align-self: end;
+  padding-block-end: 12px;
+}
+
+.consulta__lateral {
+  position: sticky;
+  inset-block-start: 24px;
+}
+
+.consulta__paciente {
+  display: none;
+  gap: 14px;
+  align-items: flex-start;
+}
+
+.ancla {
+  position: absolute;
+  inset-block-start: 0;
+}
+
+main:has(#foxy:target) .consulta__paciente--foxy,
+main:has(#max:target) .consulta__paciente--max,
+main:has(#rocky:target) .consulta__paciente--rocky,
+main:has(#nala:target) .consulta__paciente--nala,
+main:has(#simba:target) .consulta__paciente--simba,
+main:not(:has(.ancla:target)) .consulta__paciente--foxy {
+  display: flex;
+}
+
 .pacientes:has(#plan-integral:checked) .paciente:not([data-plan="integral"]),
-.pacientes:has(#plan-basico:checked) .paciente:not([data-plan="basico"]) {
+.pacientes:has(#plan-basico:checked) .paciente:not([data-plan="basico"]),
+.pacientes:has(#plan-senior:checked) .paciente:not([data-plan="senior"]),
+.pacientes:has(#plan-felino:checked) .paciente:not([data-plan="felino"]) {
   display: none;
 }
 
@@ -866,6 +1357,25 @@
 }
 
 @media (max-width: 1100px) {
+  .consulta {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .consulta__lateral {
+    position: static;
+  }
+
+  .hc__cabecera {
+    grid-template-columns: 112px minmax(0, 1fr);
+  }
+
+  .hc__dueno {
+    grid-column: 1 / -1;
+    padding: 16px 0 0;
+    border-inline-start: 0;
+    border-block-start: 1px solid var(--color-borde);
+  }
+
   .beneficios,
   .pasos,
   .audiencias,
@@ -902,6 +1412,92 @@
 @media (max-width: 760px) {
   :root {
     --margen-lateral: 16px;
+  }
+
+  .carne__cuerpo {
+    grid-template-columns: 96px minmax(0, 1fr);
+    gap: 16px;
+    align-items: center;
+    padding: 20px;
+  }
+
+  .carne__foto {
+    grid-row: auto;
+    inline-size: 96px;
+    block-size: 96px;
+  }
+
+  .carne__nombre {
+    font-size: 1.5rem;
+  }
+
+  .carne__datos {
+    grid-column: 1 / -1;
+  }
+
+  .carne__avisos {
+    grid-template-columns: minmax(0, 1fr);
+    padding: 0 20px 20px;
+  }
+
+  .carne__franja,
+  .carne__acciones {
+    padding-inline: 20px;
+  }
+
+  .agenda > li {
+    flex-wrap: wrap;
+    gap: 8px 12px;
+    padding: 14px 16px;
+  }
+
+  .agenda__hora {
+    inline-size: 100%;
+    font-size: 0.875rem;
+  }
+
+  .hc__cabecera {
+    grid-template-columns: 72px minmax(0, 1fr);
+    gap: 16px;
+  }
+
+  .hc__foto {
+    inline-size: 72px;
+    block-size: 72px;
+  }
+
+  .hc__datos,
+  .campo--triple {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .consulta__medicamento {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .signos,
+  .campo--cuadruple {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .hc__panel--consultas .linea-tiempo {
+    margin-inline-start: 0;
+    border-inline-start: 0;
+  }
+
+  .hc__panel--consultas .linea-tiempo li {
+    padding-inline-start: 0;
+    padding-block-start: 20px;
+  }
+
+  .hc__panel--consultas .linea-tiempo li::before {
+    display: none;
+  }
+
+  .hc__panel--consultas .linea-tiempo__fecha {
+    inset: 0 auto auto 0;
+    inline-size: auto;
+    text-align: start;
   }
 
   .barra__interior,
@@ -1012,6 +1608,11 @@
     flex-direction: column;
     align-items: flex-start;
     gap: 16px;
+  }
+
+  .ficha .mosaico--foto {
+    inline-size: 100%;
+    block-size: 180px;
   }
 
   .busqueda__lista {

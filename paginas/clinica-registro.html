@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Foxy · Registro clínico · Panel veterinaria · PetCare</title>
+  <title>Historia clínica · Panel veterinaria · PetCare</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Raleway:wght@600;700&display=swap">
@@ -26,101 +26,484 @@
         <a class="menu-lateral__enlace" href="clinica-planes.html"><span class="icon i-shield-check"></span>Mis planes</a>
       </nav>
       <div class="menu-lateral__pie">
-        <div class="menu-lateral__usuario"><span class="avatar">AG</span><p>Dra. Andrea Gómez<small>Clínica San Roque</small></p></div>
+        <div class="menu-lateral__usuario"><img class="avatar" src="../assets/fotos/andrea.jpg" alt=""><p>Dra. Andrea Gómez<small>Clínica San Roque</small></p></div>
         <a class="menu-lateral__enlace" href="login.html"><span class="icon i-logout"></span>Cerrar sesión</a>
       </div>
     </aside>
 
-    <main class="clinica__contenido registro-clinico">
-      <nav aria-label="Ruta"><ol class="migas"><li><a href="clinica-pacientes.html">Pacientes</a></li><li>Foxy</li></ol></nav>
+    <main class="clinica__contenido historia">
+      <span class="ancla" id="foxy"></span><span class="ancla" id="max"></span><span class="ancla" id="rocky"></span><span class="ancla" id="nala"></span><span class="ancla" id="simba"></span>
+      <section class="hc hc--foxy" aria-label="Historia clínica de Foxy">
+        <nav aria-label="Ruta"><ol class="migas"><li><a href="clinica-pacientes.html">Pacientes</a></li><li>Foxy</li></ol></nav>
 
-      <div class="fila">
-        <span class="mosaico mosaico--md mosaico--redondo mosaico--mascota"><span class="icon icon--xl i-paw"></span></span>
-        <div class="crecer">
-          <h1>Foxy</h1>
-          <p class="texto-sec">Perro criollo · Macho · 4 años · Dueña: Laura Martínez · Acceso autorizado</p>
-        </div>
-        <span class="estado estado--afiliada">Plan Integral · Afiliada</span>
-      </div>
+        <header class="tarjeta hc__cabecera">
+          <img class="hc__foto" src="../assets/fotos/foxy.jpg" alt="">
+          <div class="pila pila--media">
+            <div class="fila fila--envuelve">
+              <h1>Foxy</h1>
+              <span class="hc__numero">HC-0412</span>
+            </div>
+            <p class="texto-sec">Perro criollo · Macho · 4 años · 12 kg · Esterilizado</p>
+            <div class="chips">
+              <span class="estado estado--afiliada">Plan Integral</span>
+              <span class="estado estado--info">Sin alergias conocidas</span>
+            </div>
+          </div>
+          <div class="hc__dueno">
+            <p class="etiqueta texto-sec">DUEÑO</p>
+            <p class="texto-fuerte">Laura Martínez</p>
+            <p class="texto-pequeno texto-sec"><span class="icon icon--xs i-phone"></span> 310 555 0148</p>
+            <a class="boton boton--primario" href="clinica-consulta.html#foxy"><span class="icon icon--sm i-plus"></span>Nueva consulta</a>
+          </div>
+        </header>
 
-      <fieldset class="pestanas" aria-label="Tipo de registro">
-        <label class="pestana"><input class="sr-only" type="radio" name="tipo" id="tipo-medicacion" checked>Medicación</label>
-        <label class="pestana"><input class="sr-only" type="radio" name="tipo" id="tipo-procedimiento">Procedimientos</label>
-        <label class="pestana"><input class="sr-only" type="radio" name="tipo" id="tipo-vacuna">Vacunas</label>
-      </fieldset>
+        <fieldset class="pestanas" aria-label="Secciones de la historia clínica">
+          <label class="pestana"><input class="sr-only hc__tab-resumen" type="radio" name="tab-foxy" checked>Resumen</label>
+          <label class="pestana"><input class="sr-only hc__tab-consultas" type="radio" name="tab-foxy">Consultas</label>
+          <label class="pestana"><input class="sr-only hc__tab-medicacion" type="radio" name="tab-foxy">Medicación</label>
+          <label class="pestana"><input class="sr-only hc__tab-procedimientos" type="radio" name="tab-foxy">Procedimientos</label>
+          <label class="pestana"><input class="sr-only hc__tab-vacunas" type="radio" name="tab-foxy">Vacunas</label>
+        </fieldset>
 
-      <div class="rejilla-clinica">
-        <div class="tarjeta">
-          <form class="registro-clinico__panel registro-clinico__panel--medicacion" action="clinica-registro.html">
-            <h2 class="h3">Registrar medicación</h2>
-            <div class="campo--doble">
-              <label class="campo"><span class="campo__etiqueta">Medicamento</span><input class="campo__control" name="medicamento" placeholder="Ej. Amoxicilina" required></label>
-              <label class="campo"><span class="campo__etiqueta">Dosis</span><input class="campo__control" name="dosis" placeholder="Ej. 250 mg" required></label>
+        <div class="hc__panel hc__panel--resumen rejilla-clinica">
+          <section class="tarjeta pila" aria-label="Última consulta">
+            <div class="fila fila--entre fila--envuelve">
+              <h2 class="h3">Última consulta</h2>
+              <p class="texto-pequeno texto-sec">12 oct. 2026 · Dra. Andrea Gómez</p>
             </div>
-            <div class="campo--doble">
-              <label class="campo"><span class="campo__etiqueta">Frecuencia</span><select class="campo__control" name="frecuencia"><option>Cada 8 horas</option><option selected>Cada 12 horas</option><option>Cada 24 horas</option></select></label>
-              <label class="campo"><span class="campo__etiqueta">Vía de administración</span><select class="campo__control" name="via"><option>Oral</option><option>Inyectable</option><option>Tópica</option></select></label>
-            </div>
-            <div class="campo--doble">
-              <label class="campo"><span class="campo__etiqueta">Fecha de inicio</span><input class="campo__control" type="date" name="inicio" value="2026-11-08" required></label>
-              <label class="campo"><span class="campo__etiqueta">Fecha de fin</span><input class="campo__control" type="date" name="fin" value="2026-11-15" required></label>
-            </div>
-            <label class="campo"><span class="campo__etiqueta">Observaciones</span><input class="campo__control" name="observaciones" placeholder="Ej. Administrar con comida"></label>
-            <p class="nota"><span class="icon icon--sm i-clock"></span>Se guardará a nombre de Dra. Andrea Gómez con fecha y hora. Los registros no se borran: las correcciones quedan como nueva anotación.</p>
-            <div class="fila fila--fin">
-              <button class="boton boton--texto" type="reset">Cancelar</button>
-              <button class="boton boton--primario" type="submit">Guardar registro</button>
-            </div>
-          </form>
-
-          <form class="registro-clinico__panel registro-clinico__panel--procedimiento" action="clinica-registro.html">
-            <h2 class="h3">Registrar procedimiento</h2>
-            <div class="campo--doble">
-              <label class="campo"><span class="campo__etiqueta">Procedimiento</span><input class="campo__control" name="procedimiento" placeholder="Ej. Limpieza dental" required></label>
-              <label class="campo"><span class="campo__etiqueta">Fecha</span><input class="campo__control" type="date" name="fecha" value="2026-11-08" required></label>
-            </div>
-            <label class="campo"><span class="campo__etiqueta">Descripción</span><input class="campo__control" name="descripcion" placeholder="Ej. Con anestesia general, sin complicaciones" required></label>
-            <label class="campo"><span class="campo__etiqueta">Profesional responsable</span><input class="campo__control" name="profesional" value="Dra. Andrea Gómez" required></label>
-            <div class="fila fila--fin">
-              <button class="boton boton--texto" type="reset">Cancelar</button>
-              <button class="boton boton--primario" type="submit">Guardar registro</button>
-            </div>
-          </form>
-
-          <form class="registro-clinico__panel registro-clinico__panel--vacuna" action="clinica-registro.html">
-            <h2 class="h3">Registrar vacuna</h2>
-            <div class="campo--doble">
-              <label class="campo"><span class="campo__etiqueta">Vacuna</span><input class="campo__control" name="vacuna" placeholder="Ej. Rabia" required></label>
-              <label class="campo"><span class="campo__etiqueta">Lote</span><input class="campo__control" name="lote" placeholder="Ej. R-2291"></label>
-            </div>
-            <div class="campo--doble">
-              <label class="campo"><span class="campo__etiqueta">Fecha de aplicación</span><input class="campo__control" type="date" name="fecha" value="2026-11-08" required></label>
-              <label class="campo"><span class="campo__etiqueta">Próximo refuerzo</span><input class="campo__control" type="date" name="refuerzo"></label>
-            </div>
-            <label class="campo"><span class="campo__etiqueta">Profesional responsable</span><input class="campo__control" name="profesional" value="Dra. Andrea Gómez" required></label>
-            <div class="fila fila--fin">
-              <button class="boton boton--texto" type="reset">Cancelar</button>
-              <button class="boton boton--primario" type="submit">Guardar registro</button>
-            </div>
-          </form>
+            <dl class="hc__datos">
+              <div><dt>Motivo</dt><dd>Rascado y mal olor en el oído derecho</dd></div>
+              <div><dt>Diagnóstico</dt><dd>Otitis externa bacteriana</dd></div>
+            </dl>
+            <dl class="signos">
+                  <div><dt>Peso</dt><dd>12 kg</dd></div>
+                  <div><dt>Temperatura</dt><dd>38,6 °C</dd></div>
+                  <div><dt>Frec. cardiaca</dt><dd>96 lpm</dd></div>
+                  <div><dt>Frec. respiratoria</dt><dd>24 rpm</dd></div>
+            </dl>
+          </section>
+          <section class="tarjeta pila" aria-label="Pendientes">
+            <h2 class="h3">Pendientes</h2>
+            <ul class="hc__pendientes">
+                  <li><span class="estado estado--pendiente">15 nov.</span>Control de otitis</li>
+                  <li><span class="estado estado--info">mar. 2027</span>Refuerzo de rabia</li>
+            </ul>
+          </section>
         </div>
 
-        <section class="tarjeta pila pila--media" aria-labelledby="titulo-reciente">
-          <h2 class="h3" id="titulo-reciente">Historial reciente</h2>
+        <div class="hc__panel hc__panel--consultas tarjeta">
+          <ol class="linea-tiempo">
+              <li><time class="linea-tiempo__fecha">12 oct.</time><div><p class="texto-fuerte">Otitis externa bacteriana</p><p class="texto-pequeno texto-sec">Motivo: Rascado y mal olor en el oído derecho · Dra. Andrea Gómez</p></div></li>
+              <li><time class="linea-tiempo__fecha">2 sep.</time><div><p class="texto-fuerte">Sarro dental grado II</p><p class="texto-pequeno texto-sec">Motivo: Mal aliento persistente · Dr. Julián Pardo</p></div></li>
+              <li><time class="linea-tiempo__fecha">15 mar.</time><div><p class="texto-fuerte">Paciente sano</p><p class="texto-pequeno texto-sec">Motivo: Vacunación anual · Dra. Andrea Gómez</p></div></li>
+          </ol>
+        </div>
+
+        <div class="hc__panel hc__panel--medicacion tarjeta pila pila--media">
           <article class="tarjeta registro">
             <span class="mosaico mosaico--sm"><span class="icon i-pill"></span></span>
-            <div><p class="texto-fuerte">Amoxicilina 250 mg</p><p class="texto-pequeno texto-sec">1 tableta cada 12 horas · 12 al 19 oct.</p><p class="registro__autor"><span class="icon icon--xs i-user"></span>Dra. Andrea Gómez · 12 oct. 2026</p></div>
+            <div><p class="texto-fuerte">Amoxicilina 250 mg</p><p class="texto-pequeno texto-sec">1 tableta cada 12 horas · del 12 al 19 oct.</p><p class="registro__autor"><span class="icon icon--xs i-user"></span>Dra. Andrea Gómez · 12 oct. 2026</p></div>
           </article>
+          <article class="tarjeta registro">
+            <span class="mosaico mosaico--sm"><span class="icon i-pill"></span></span>
+            <div><p class="texto-fuerte">Meloxicam 1,5 mg/ml</p><p class="texto-pequeno texto-sec">0,5 ml cada 24 horas con comida · del 12 al 15 oct.</p><p class="registro__autor"><span class="icon icon--xs i-user"></span>Dra. Andrea Gómez · 12 oct. 2026</p></div>
+          </article>
+          <article class="tarjeta registro">
+            <span class="mosaico mosaico--sm"><span class="icon i-pill"></span></span>
+            <div><p class="texto-fuerte">Prednisolona 5 mg</p><p class="texto-pequeno texto-sec">Media tableta diaria · del 2 al 9 ago.</p><p class="registro__autor"><span class="icon icon--xs i-user"></span>Dr. Julián Pardo · 2 ago. 2026</p></div>
+          </article>
+        </div>
+
+        <div class="hc__panel hc__panel--procedimientos tarjeta pila pila--media">
           <article class="tarjeta registro registro--procedimiento">
             <span class="mosaico mosaico--sm"><span class="icon i-clipboard"></span></span>
             <div><p class="texto-fuerte">Limpieza dental</p><p class="texto-pequeno texto-sec">Con anestesia general · sin complicaciones</p><p class="registro__autor"><span class="icon icon--xs i-user"></span>Dr. Julián Pardo · 2 sep. 2026</p></div>
           </article>
+          <article class="tarjeta registro registro--procedimiento">
+            <span class="mosaico mosaico--sm"><span class="icon i-clipboard"></span></span>
+            <div><p class="texto-fuerte">Esterilización</p><p class="texto-pequeno texto-sec">Recuperación normal · retiro de puntos a los 10 días</p><p class="registro__autor"><span class="icon icon--xs i-user"></span>Dra. Andrea Gómez · 20 jun. 2024</p></div>
+          </article>
+        </div>
+
+        <div class="hc__panel hc__panel--vacunas tarjeta pila pila--media">
           <article class="tarjeta registro registro--vacuna">
             <span class="mosaico mosaico--sm"><span class="icon i-syringe"></span></span>
-            <div><p class="texto-fuerte">Rabia</p><p class="texto-pequeno texto-sec">Refuerzo anual · Lote R-2291</p><p class="registro__autor"><span class="icon icon--xs i-user"></span>Dra. Andrea Gómez · 15 mar. 2026</p></div>
+            <div><p class="texto-fuerte">Rabia</p><p class="texto-pequeno texto-sec">Refuerzo anual · Lote R-2291 · próximo en mar. 2027</p><p class="registro__autor"><span class="icon icon--xs i-user"></span>Dra. Andrea Gómez · 15 mar. 2026</p></div>
           </article>
-        </section>
-      </div>
+          <article class="tarjeta registro registro--vacuna">
+            <span class="mosaico mosaico--sm"><span class="icon i-syringe"></span></span>
+            <div><p class="texto-fuerte">Polivalente</p><p class="texto-pequeno texto-sec">Refuerzo anual · Lote P-8810 · próximo en mar. 2027</p><p class="registro__autor"><span class="icon icon--xs i-user"></span>Dra. Andrea Gómez · 15 mar. 2026</p></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="hc hc--max" aria-label="Historia clínica de Max">
+        <nav aria-label="Ruta"><ol class="migas"><li><a href="clinica-pacientes.html">Pacientes</a></li><li>Max</li></ol></nav>
+
+        <header class="tarjeta hc__cabecera">
+          <img class="hc__foto" src="../assets/fotos/max.jpg" alt="">
+          <div class="pila pila--media">
+            <div class="fila fila--envuelve">
+              <h1>Max</h1>
+              <span class="hc__numero">HC-0388</span>
+            </div>
+            <p class="texto-sec">Labrador · Macho · 8 años · 34 kg · Esterilizado</p>
+            <div class="chips">
+              <span class="estado estado--afiliada">Plan Senior</span>
+              <span class="estado estado--rechazada">Alergia a la dipirona</span>
+            </div>
+          </div>
+          <div class="hc__dueno">
+            <p class="etiqueta texto-sec">DUEÑO</p>
+            <p class="texto-fuerte">Andrés Gil</p>
+            <p class="texto-pequeno texto-sec"><span class="icon icon--xs i-phone"></span> 311 555 0177</p>
+            <a class="boton boton--primario" href="clinica-consulta.html#max"><span class="icon icon--sm i-plus"></span>Nueva consulta</a>
+          </div>
+        </header>
+
+        <fieldset class="pestanas" aria-label="Secciones de la historia clínica">
+          <label class="pestana"><input class="sr-only hc__tab-resumen" type="radio" name="tab-max" checked>Resumen</label>
+          <label class="pestana"><input class="sr-only hc__tab-consultas" type="radio" name="tab-max">Consultas</label>
+          <label class="pestana"><input class="sr-only hc__tab-medicacion" type="radio" name="tab-max">Medicación</label>
+          <label class="pestana"><input class="sr-only hc__tab-procedimientos" type="radio" name="tab-max">Procedimientos</label>
+          <label class="pestana"><input class="sr-only hc__tab-vacunas" type="radio" name="tab-max">Vacunas</label>
+        </fieldset>
+
+        <div class="hc__panel hc__panel--resumen rejilla-clinica">
+          <section class="tarjeta pila" aria-label="Última consulta">
+            <div class="fila fila--entre fila--envuelve">
+              <h2 class="h3">Última consulta</h2>
+              <p class="texto-pequeno texto-sec">9 nov. 2026 · Dra. Andrea Gómez</p>
+            </div>
+            <dl class="hc__datos">
+              <div><dt>Motivo</dt><dd>Control senior semestral</dd></div>
+              <div><dt>Diagnóstico</dt><dd>Artrosis leve de cadera</dd></div>
+            </dl>
+            <dl class="signos">
+                  <div><dt>Peso</dt><dd>34 kg</dd></div>
+                  <div><dt>Temperatura</dt><dd>38,4 °C</dd></div>
+                  <div><dt>Frec. cardiaca</dt><dd>88 lpm</dd></div>
+                  <div><dt>Frec. respiratoria</dt><dd>20 rpm</dd></div>
+            </dl>
+          </section>
+          <section class="tarjeta pila" aria-label="Pendientes">
+            <h2 class="h3">Pendientes</h2>
+            <ul class="hc__pendientes">
+                  <li><span class="estado estado--pendiente">12 nov.</span>Resultados de laboratorio</li>
+                  <li><span class="estado estado--info">may. 2027</span>Próximo control senior</li>
+            </ul>
+          </section>
+        </div>
+
+        <div class="hc__panel hc__panel--consultas tarjeta">
+          <ol class="linea-tiempo">
+              <li><time class="linea-tiempo__fecha">9 nov.</time><div><p class="texto-fuerte">Artrosis leve de cadera</p><p class="texto-pequeno texto-sec">Motivo: Control senior semestral · Dra. Andrea Gómez</p></div></li>
+              <li><time class="linea-tiempo__fecha">28 oct.</time><div><p class="texto-fuerte">Paciente sano</p><p class="texto-pequeno texto-sec">Motivo: Refuerzo de vacuna polivalente · Dr. Julián Pardo</p></div></li>
+          </ol>
+        </div>
+
+        <div class="hc__panel hc__panel--medicacion tarjeta pila pila--media">
+          <article class="tarjeta registro">
+            <span class="mosaico mosaico--sm"><span class="icon i-pill"></span></span>
+            <div><p class="texto-fuerte">Carprofeno 75 mg</p><p class="texto-pequeno texto-sec">1 tableta cada 24 horas con comida · del 9 nov. al 9 dic.</p><p class="registro__autor"><span class="icon icon--xs i-user"></span>Dra. Andrea Gómez · 9 nov. 2026</p></div>
+          </article>
+        </div>
+
+        <div class="hc__panel hc__panel--procedimientos tarjeta pila pila--media">
+          <article class="tarjeta registro registro--procedimiento">
+            <span class="mosaico mosaico--sm"><span class="icon i-clipboard"></span></span>
+            <div><p class="texto-fuerte">Radiografía de cadera</p><p class="texto-pequeno texto-sec">Signos leves de artrosis bilateral</p><p class="registro__autor"><span class="icon icon--xs i-user"></span>Dra. Andrea Gómez · 9 nov. 2026</p></div>
+          </article>
+          <article class="tarjeta registro registro--procedimiento">
+            <span class="mosaico mosaico--sm"><span class="icon i-clipboard"></span></span>
+            <div><p class="texto-fuerte">Toma de muestras de laboratorio</p><p class="texto-pequeno texto-sec">Hemograma y química sanguínea</p><p class="registro__autor"><span class="icon icon--xs i-user"></span>Dra. Andrea Gómez · 9 nov. 2026</p></div>
+          </article>
+        </div>
+
+        <div class="hc__panel hc__panel--vacunas tarjeta pila pila--media">
+          <article class="tarjeta registro registro--vacuna">
+            <span class="mosaico mosaico--sm"><span class="icon i-syringe"></span></span>
+            <div><p class="texto-fuerte">Polivalente</p><p class="texto-pequeno texto-sec">Refuerzo anual · Lote P-8810 · próximo en oct. 2027</p><p class="registro__autor"><span class="icon icon--xs i-user"></span>Dr. Julián Pardo · 28 oct. 2026</p></div>
+          </article>
+          <article class="tarjeta registro registro--vacuna">
+            <span class="mosaico mosaico--sm"><span class="icon i-syringe"></span></span>
+            <div><p class="texto-fuerte">Rabia</p><p class="texto-pequeno texto-sec">Refuerzo anual · Lote R-2240 · próximo en feb. 2027</p><p class="registro__autor"><span class="icon icon--xs i-user"></span>Dr. Julián Pardo · 14 feb. 2026</p></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="hc hc--rocky" aria-label="Historia clínica de Rocky">
+        <nav aria-label="Ruta"><ol class="migas"><li><a href="clinica-pacientes.html">Pacientes</a></li><li>Rocky</li></ol></nav>
+
+        <header class="tarjeta hc__cabecera">
+          <img class="hc__foto" src="../assets/fotos/rocky.jpg" alt="">
+          <div class="pila pila--media">
+            <div class="fila fila--envuelve">
+              <h1>Rocky</h1>
+              <span class="hc__numero">HC-0451</span>
+            </div>
+            <p class="texto-sec">Bulldog francés · Macho · 5 años · 13 kg · No esterilizado</p>
+            <div class="chips">
+              <span class="estado estado--afiliada">Plan Básico</span>
+              <span class="estado estado--info">Sin alergias conocidas</span>
+            </div>
+          </div>
+          <div class="hc__dueno">
+            <p class="etiqueta texto-sec">DUEÑO</p>
+            <p class="texto-fuerte">Diana Castro</p>
+            <p class="texto-pequeno texto-sec"><span class="icon icon--xs i-phone"></span> 312 555 0190</p>
+            <a class="boton boton--primario" href="clinica-consulta.html#rocky"><span class="icon icon--sm i-plus"></span>Nueva consulta</a>
+          </div>
+        </header>
+
+        <fieldset class="pestanas" aria-label="Secciones de la historia clínica">
+          <label class="pestana"><input class="sr-only hc__tab-resumen" type="radio" name="tab-rocky" checked>Resumen</label>
+          <label class="pestana"><input class="sr-only hc__tab-consultas" type="radio" name="tab-rocky">Consultas</label>
+          <label class="pestana"><input class="sr-only hc__tab-medicacion" type="radio" name="tab-rocky">Medicación</label>
+          <label class="pestana"><input class="sr-only hc__tab-procedimientos" type="radio" name="tab-rocky">Procedimientos</label>
+          <label class="pestana"><input class="sr-only hc__tab-vacunas" type="radio" name="tab-rocky">Vacunas</label>
+        </fieldset>
+
+        <div class="hc__panel hc__panel--resumen rejilla-clinica">
+          <section class="tarjeta pila" aria-label="Última consulta">
+            <div class="fila fila--entre fila--envuelve">
+              <h2 class="h3">Última consulta</h2>
+              <p class="texto-pequeno texto-sec">19 oct. 2026 · Dra. Andrea Gómez</p>
+            </div>
+            <dl class="hc__datos">
+              <div><dt>Motivo</dt><dd>Ronquidos fuertes y cansancio al caminar</dd></div>
+              <div><dt>Diagnóstico</dt><dd>Síndrome braquicefálico leve</dd></div>
+            </dl>
+            <dl class="signos">
+                  <div><dt>Peso</dt><dd>13 kg</dd></div>
+                  <div><dt>Temperatura</dt><dd>38,9 °C</dd></div>
+                  <div><dt>Frec. cardiaca</dt><dd>110 lpm</dd></div>
+                  <div><dt>Frec. respiratoria</dt><dd>32 rpm</dd></div>
+            </dl>
+          </section>
+          <section class="tarjeta pila" aria-label="Pendientes">
+            <h2 class="h3">Pendientes</h2>
+            <ul class="hc__pendientes">
+                  <li><span class="estado estado--pendiente">Hoy 10:00</span>Revisión respiratoria</li>
+                  <li><span class="estado estado--info">feb. 2027</span>Refuerzo de rabia</li>
+            </ul>
+          </section>
+        </div>
+
+        <div class="hc__panel hc__panel--consultas tarjeta">
+          <ol class="linea-tiempo">
+              <li><time class="linea-tiempo__fecha">19 oct.</time><div><p class="texto-fuerte">Síndrome braquicefálico leve</p><p class="texto-pequeno texto-sec">Motivo: Ronquidos fuertes y cansancio al caminar · Dra. Andrea Gómez</p></div></li>
+              <li><time class="linea-tiempo__fecha">5 feb.</time><div><p class="texto-fuerte">Paciente sano</p><p class="texto-pequeno texto-sec">Motivo: Vacunación anual · Dr. Julián Pardo</p></div></li>
+          </ol>
+        </div>
+
+        <div class="hc__panel hc__panel--medicacion tarjeta pila pila--media">
+          <p class="vacio texto-sec">Rocky no tiene medicación registrada.</p>
+        </div>
+
+        <div class="hc__panel hc__panel--procedimientos tarjeta pila pila--media">
+          <p class="vacio texto-sec">Rocky no tiene procedimientos registrados.</p>
+        </div>
+
+        <div class="hc__panel hc__panel--vacunas tarjeta pila pila--media">
+          <article class="tarjeta registro registro--vacuna">
+            <span class="mosaico mosaico--sm"><span class="icon i-syringe"></span></span>
+            <div><p class="texto-fuerte">Rabia</p><p class="texto-pequeno texto-sec">Refuerzo anual · Lote R-2240 · próximo en feb. 2027</p><p class="registro__autor"><span class="icon icon--xs i-user"></span>Dr. Julián Pardo · 5 feb. 2026</p></div>
+          </article>
+          <article class="tarjeta registro registro--vacuna">
+            <span class="mosaico mosaico--sm"><span class="icon i-syringe"></span></span>
+            <div><p class="texto-fuerte">Polivalente</p><p class="texto-pequeno texto-sec">Refuerzo anual · Lote P-8702 · próximo en feb. 2027</p><p class="registro__autor"><span class="icon icon--xs i-user"></span>Dr. Julián Pardo · 5 feb. 2026</p></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="hc hc--nala" aria-label="Historia clínica de Nala">
+        <nav aria-label="Ruta"><ol class="migas"><li><a href="clinica-pacientes.html">Pacientes</a></li><li>Nala</li></ol></nav>
+
+        <header class="tarjeta hc__cabecera">
+          <img class="hc__foto" src="../assets/fotos/nala.jpg" alt="">
+          <div class="pila pila--media">
+            <div class="fila fila--envuelve">
+              <h1>Nala</h1>
+              <span class="hc__numero">HC-0467</span>
+            </div>
+            <p class="texto-sec">Gata siamés · Hembra · 2 años · 3,8 kg · Esterilizada</p>
+            <div class="chips">
+              <span class="estado estado--afiliada">Plan Felino</span>
+              <span class="estado estado--info">Sin alergias conocidas</span>
+            </div>
+          </div>
+          <div class="hc__dueno">
+            <p class="etiqueta texto-sec">DUEÑO</p>
+            <p class="texto-fuerte">Jorge Pineda</p>
+            <p class="texto-pequeno texto-sec"><span class="icon icon--xs i-phone"></span> 313 555 0122</p>
+            <a class="boton boton--primario" href="clinica-consulta.html#nala"><span class="icon icon--sm i-plus"></span>Nueva consulta</a>
+          </div>
+        </header>
+
+        <fieldset class="pestanas" aria-label="Secciones de la historia clínica">
+          <label class="pestana"><input class="sr-only hc__tab-resumen" type="radio" name="tab-nala" checked>Resumen</label>
+          <label class="pestana"><input class="sr-only hc__tab-consultas" type="radio" name="tab-nala">Consultas</label>
+          <label class="pestana"><input class="sr-only hc__tab-medicacion" type="radio" name="tab-nala">Medicación</label>
+          <label class="pestana"><input class="sr-only hc__tab-procedimientos" type="radio" name="tab-nala">Procedimientos</label>
+          <label class="pestana"><input class="sr-only hc__tab-vacunas" type="radio" name="tab-nala">Vacunas</label>
+        </fieldset>
+
+        <div class="hc__panel hc__panel--resumen rejilla-clinica">
+          <section class="tarjeta pila" aria-label="Última consulta">
+            <div class="fila fila--entre fila--envuelve">
+              <h2 class="h3">Última consulta</h2>
+              <p class="texto-pequeno texto-sec">26 oct. 2026 · Dra. Andrea Gómez</p>
+            </div>
+            <dl class="hc__datos">
+              <div><dt>Motivo</dt><dd>Esterilización programada</dd></div>
+              <div><dt>Diagnóstico</dt><dd>Paciente sana, apta para cirugía</dd></div>
+            </dl>
+            <dl class="signos">
+                  <div><dt>Peso</dt><dd>3,8 kg</dd></div>
+                  <div><dt>Temperatura</dt><dd>38,5 °C</dd></div>
+                  <div><dt>Frec. cardiaca</dt><dd>160 lpm</dd></div>
+                  <div><dt>Frec. respiratoria</dt><dd>28 rpm</dd></div>
+            </dl>
+          </section>
+          <section class="tarjeta pila" aria-label="Pendientes">
+            <h2 class="h3">Pendientes</h2>
+            <ul class="hc__pendientes">
+                  <li><span class="estado estado--pendiente">Hoy 11:30</span>Control posesterilización</li>
+                  <li><span class="estado estado--info">oct. 2027</span>Refuerzo triple felina</li>
+            </ul>
+          </section>
+        </div>
+
+        <div class="hc__panel hc__panel--consultas tarjeta">
+          <ol class="linea-tiempo">
+              <li><time class="linea-tiempo__fecha">26 oct.</time><div><p class="texto-fuerte">Paciente sana, apta para cirugía</p><p class="texto-pequeno texto-sec">Motivo: Esterilización programada · Dra. Andrea Gómez</p></div></li>
+              <li><time class="linea-tiempo__fecha">3 oct.</time><div><p class="texto-fuerte">Paciente sana</p><p class="texto-pequeno texto-sec">Motivo: Vacunación y desparasitación · Dr. Julián Pardo</p></div></li>
+          </ol>
+        </div>
+
+        <div class="hc__panel hc__panel--medicacion tarjeta pila pila--media">
+          <article class="tarjeta registro">
+            <span class="mosaico mosaico--sm"><span class="icon i-pill"></span></span>
+            <div><p class="texto-fuerte">Meloxicam oral 0,5 mg/ml</p><p class="texto-pequeno texto-sec">0,1 ml cada 24 horas · del 26 al 29 oct.</p><p class="registro__autor"><span class="icon icon--xs i-user"></span>Dra. Andrea Gómez · 26 oct. 2026</p></div>
+          </article>
+        </div>
+
+        <div class="hc__panel hc__panel--procedimientos tarjeta pila pila--media">
+          <article class="tarjeta registro registro--procedimiento">
+            <span class="mosaico mosaico--sm"><span class="icon i-clipboard"></span></span>
+            <div><p class="texto-fuerte">Esterilización</p><p class="texto-pequeno texto-sec">Ovariohisterectomía sin complicaciones</p><p class="registro__autor"><span class="icon icon--xs i-user"></span>Dra. Andrea Gómez · 26 oct. 2026</p></div>
+          </article>
+          <article class="tarjeta registro registro--procedimiento">
+            <span class="mosaico mosaico--sm"><span class="icon i-clipboard"></span></span>
+            <div><p class="texto-fuerte">Desparasitación interna y externa</p><p class="texto-pequeno texto-sec">Dosis según peso</p><p class="registro__autor"><span class="icon icon--xs i-user"></span>Dr. Julián Pardo · 3 oct. 2026</p></div>
+          </article>
+        </div>
+
+        <div class="hc__panel hc__panel--vacunas tarjeta pila pila--media">
+          <article class="tarjeta registro registro--vacuna">
+            <span class="mosaico mosaico--sm"><span class="icon i-syringe"></span></span>
+            <div><p class="texto-fuerte">Triple felina</p><p class="texto-pequeno texto-sec">Refuerzo anual · Lote TF-1180 · próximo en oct. 2027</p><p class="registro__autor"><span class="icon icon--xs i-user"></span>Dr. Julián Pardo · 3 oct. 2026</p></div>
+          </article>
+          <article class="tarjeta registro registro--vacuna">
+            <span class="mosaico mosaico--sm"><span class="icon i-syringe"></span></span>
+            <div><p class="texto-fuerte">Rabia</p><p class="texto-pequeno texto-sec">Refuerzo anual · Lote R-2291 · próximo en oct. 2027</p><p class="registro__autor"><span class="icon icon--xs i-user"></span>Dr. Julián Pardo · 3 oct. 2026</p></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="hc hc--simba" aria-label="Historia clínica de Simba">
+        <nav aria-label="Ruta"><ol class="migas"><li><a href="clinica-pacientes.html">Pacientes</a></li><li>Simba</li></ol></nav>
+
+        <header class="tarjeta hc__cabecera">
+          <img class="hc__foto" src="../assets/fotos/simba.jpg" alt="">
+          <div class="pila pila--media">
+            <div class="fila fila--envuelve">
+              <h1>Simba</h1>
+              <span class="hc__numero">HC-0402</span>
+            </div>
+            <p class="texto-sec">Golden retriever · Macho · 7 años · 31 kg · Esterilizado</p>
+            <div class="chips">
+              <span class="estado estado--afiliada">Plan Integral</span>
+              <span class="estado estado--rechazada">Alergia alimentaria al pollo</span>
+            </div>
+          </div>
+          <div class="hc__dueno">
+            <p class="etiqueta texto-sec">DUEÑO</p>
+            <p class="texto-fuerte">Marta León</p>
+            <p class="texto-pequeno texto-sec"><span class="icon icon--xs i-phone"></span> 314 555 0163</p>
+            <a class="boton boton--primario" href="clinica-consulta.html#simba"><span class="icon icon--sm i-plus"></span>Nueva consulta</a>
+          </div>
+        </header>
+
+        <fieldset class="pestanas" aria-label="Secciones de la historia clínica">
+          <label class="pestana"><input class="sr-only hc__tab-resumen" type="radio" name="tab-simba" checked>Resumen</label>
+          <label class="pestana"><input class="sr-only hc__tab-consultas" type="radio" name="tab-simba">Consultas</label>
+          <label class="pestana"><input class="sr-only hc__tab-medicacion" type="radio" name="tab-simba">Medicación</label>
+          <label class="pestana"><input class="sr-only hc__tab-procedimientos" type="radio" name="tab-simba">Procedimientos</label>
+          <label class="pestana"><input class="sr-only hc__tab-vacunas" type="radio" name="tab-simba">Vacunas</label>
+        </fieldset>
+
+        <div class="hc__panel hc__panel--resumen rejilla-clinica">
+          <section class="tarjeta pila" aria-label="Última consulta">
+            <div class="fila fila--entre fila--envuelve">
+              <h2 class="h3">Última consulta</h2>
+              <p class="texto-pequeno texto-sec">25 sep. 2026 · Dr. Julián Pardo</p>
+            </div>
+            <dl class="hc__datos">
+              <div><dt>Motivo</dt><dd>Cojera en la pata delantera izquierda</dd></div>
+              <div><dt>Diagnóstico</dt><dd>Esguince de carpo</dd></div>
+            </dl>
+            <dl class="signos">
+                  <div><dt>Peso</dt><dd>31 kg</dd></div>
+                  <div><dt>Temperatura</dt><dd>38,3 °C</dd></div>
+                  <div><dt>Frec. cardiaca</dt><dd>84 lpm</dd></div>
+                  <div><dt>Frec. respiratoria</dt><dd>18 rpm</dd></div>
+            </dl>
+          </section>
+          <section class="tarjeta pila" aria-label="Pendientes">
+            <h2 class="h3">Pendientes</h2>
+            <ul class="hc__pendientes">
+                  <li><span class="estado estado--pendiente">Hoy 3:00 p. m.</span>Chequeo y laboratorio</li>
+                  <li><span class="estado estado--info">jun. 2027</span>Refuerzo de rabia</li>
+            </ul>
+          </section>
+        </div>
+
+        <div class="hc__panel hc__panel--consultas tarjeta">
+          <ol class="linea-tiempo">
+              <li><time class="linea-tiempo__fecha">25 sep.</time><div><p class="texto-fuerte">Esguince de carpo</p><p class="texto-pequeno texto-sec">Motivo: Cojera en la pata delantera izquierda · Dr. Julián Pardo</p></div></li>
+              <li><time class="linea-tiempo__fecha">10 jun.</time><div><p class="texto-fuerte">Paciente sano</p><p class="texto-pequeno texto-sec">Motivo: Vacunación anual · Dra. Andrea Gómez</p></div></li>
+          </ol>
+        </div>
+
+        <div class="hc__panel hc__panel--medicacion tarjeta pila pila--media">
+          <article class="tarjeta registro">
+            <span class="mosaico mosaico--sm"><span class="icon i-pill"></span></span>
+            <div><p class="texto-fuerte">Carprofeno 100 mg</p><p class="texto-pequeno texto-sec">1 tableta cada 24 horas con comida · del 25 sep. al 2 oct.</p><p class="registro__autor"><span class="icon icon--xs i-user"></span>Dr. Julián Pardo · 25 sep. 2026</p></div>
+          </article>
+        </div>
+
+        <div class="hc__panel hc__panel--procedimientos tarjeta pila pila--media">
+          <article class="tarjeta registro registro--procedimiento">
+            <span class="mosaico mosaico--sm"><span class="icon i-clipboard"></span></span>
+            <div><p class="texto-fuerte">Radiografía de carpo</p><p class="texto-pequeno texto-sec">Sin fractura · inflamación de tejidos blandos</p><p class="registro__autor"><span class="icon icon--xs i-user"></span>Dr. Julián Pardo · 25 sep. 2026</p></div>
+          </article>
+        </div>
+
+        <div class="hc__panel hc__panel--vacunas tarjeta pila pila--media">
+          <article class="tarjeta registro registro--vacuna">
+            <span class="mosaico mosaico--sm"><span class="icon i-syringe"></span></span>
+            <div><p class="texto-fuerte">Rabia</p><p class="texto-pequeno texto-sec">Refuerzo anual · Lote R-2255 · próximo en jun. 2027</p><p class="registro__autor"><span class="icon icon--xs i-user"></span>Dra. Andrea Gómez · 10 jun. 2026</p></div>
+          </article>
+          <article class="tarjeta registro registro--vacuna">
+            <span class="mosaico mosaico--sm"><span class="icon i-syringe"></span></span>
+            <div><p class="texto-fuerte">Polivalente</p><p class="texto-pequeno texto-sec">Refuerzo anual · Lote P-8750 · próximo en jun. 2027</p><p class="registro__autor"><span class="icon icon--xs i-user"></span>Dra. Andrea Gómez · 10 jun. 2026</p></div>
+          </article>
+        </div>
+      </section>
+
+      <p class="nota"><span class="icon icon--sm i-shield-check"></span>Cada registro guarda quién lo creó y cuándo. Los registros no se borran: las correcciones quedan como una nueva anotación.</p>
     </main>
   </div>
 </body>

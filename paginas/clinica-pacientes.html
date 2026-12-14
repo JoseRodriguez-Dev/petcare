@@ -26,7 +26,7 @@
         <a class="menu-lateral__enlace" href="clinica-planes.html"><span class="icon i-shield-check"></span>Mis planes</a>
       </nav>
       <div class="menu-lateral__pie">
-        <div class="menu-lateral__usuario"><span class="avatar">AG</span><p>Dra. Andrea Gómez<small>Clínica San Roque</small></p></div>
+        <div class="menu-lateral__usuario"><img class="avatar" src="../assets/fotos/andrea.jpg" alt=""><p>Dra. Andrea Gómez<small>Clínica San Roque</small></p></div>
         <a class="menu-lateral__enlace" href="login.html"><span class="icon i-logout"></span>Cerrar sesión</a>
       </div>
     </aside>
@@ -47,6 +47,8 @@
           <label class="pestana"><input class="sr-only" type="radio" name="plan" id="plan-todos" checked>Todos</label>
           <label class="pestana"><input class="sr-only" type="radio" name="plan" id="plan-integral">Plan Integral</label>
           <label class="pestana"><input class="sr-only" type="radio" name="plan" id="plan-basico">Plan Básico</label>
+          <label class="pestana"><input class="sr-only" type="radio" name="plan" id="plan-senior">Plan Senior</label>
+          <label class="pestana"><input class="sr-only" type="radio" name="plan" id="plan-felino">Plan Felino</label>
         </fieldset>
       </div>
 
@@ -57,29 +59,29 @@
           </thead>
           <tbody>
             <tr class="paciente" data-plan="integral">
-              <td><div class="fila"><span class="mosaico mosaico--sm mosaico--redondo mosaico--mascota"><span class="icon icon--sm i-paw"></span></span><div><p class="texto-fuerte">Foxy</p><p class="texto-pequeno texto-sec">Perro criollo · 4 años</p></div></div></td>
+              <td><div class="fila"><img class="mosaico mosaico--sm mosaico--redondo mosaico--foto" src="../assets/fotos/foxy.jpg" alt=""><div><p class="texto-fuerte">Foxy</p><p class="texto-pequeno texto-sec">Perro criollo · 4 años</p></div></div></td>
               <td>Laura Martínez</td><td><span class="estado estado--info">Plan Integral</span></td><td class="texto-sec">Amoxicilina · 12 oct.</td>
-              <td class="tabla__acciones"><a class="boton boton--texto boton--compacto" href="clinica-registro.html">Ver historial</a></td>
+              <td class="tabla__acciones"><a class="boton boton--texto boton--compacto" href="clinica-registro.html#foxy">Ver historial</a></td>
+            </tr>
+            <tr class="paciente" data-plan="senior">
+              <td><div class="fila"><img class="mosaico mosaico--sm mosaico--redondo mosaico--foto" src="../assets/fotos/max.jpg" alt=""><div><p class="texto-fuerte">Max</p><p class="texto-pequeno texto-sec">Labrador · 8 años</p></div></div></td>
+              <td>Andrés Gil</td><td><span class="estado estado--info">Plan Senior</span></td><td class="texto-sec">Polivalente · 28 oct.</td>
+              <td class="tabla__acciones"><a class="boton boton--texto boton--compacto" href="clinica-registro.html#max">Ver historial</a></td>
             </tr>
             <tr class="paciente" data-plan="basico">
-              <td><div class="fila"><span class="mosaico mosaico--sm mosaico--redondo mosaico--mascota"><span class="icon icon--sm i-paw"></span></span><div><p class="texto-fuerte">Max</p><p class="texto-pequeno texto-sec">Labrador · 8 años</p></div></div></td>
-              <td>Andrés Gil</td><td><span class="estado estado--info">Plan Básico</span></td><td class="texto-sec">Polivalente · 28 oct.</td>
-              <td class="tabla__acciones"><a class="boton boton--texto boton--compacto" href="clinica-registro.html">Ver historial</a></td>
+              <td><div class="fila"><img class="mosaico mosaico--sm mosaico--redondo mosaico--foto" src="../assets/fotos/rocky.jpg" alt=""><div><p class="texto-fuerte">Rocky</p><p class="texto-pequeno texto-sec">Bulldog francés · 5 años</p></div></div></td>
+              <td>Diana Castro</td><td><span class="estado estado--info">Plan Básico</span></td><td class="texto-sec">Control general · 19 oct.</td>
+              <td class="tabla__acciones"><a class="boton boton--texto boton--compacto" href="clinica-registro.html#rocky">Ver historial</a></td>
+            </tr>
+            <tr class="paciente" data-plan="felino">
+              <td><div class="fila"><img class="mosaico mosaico--sm mosaico--redondo mosaico--foto" src="../assets/fotos/nala.jpg" alt=""><div><p class="texto-fuerte">Nala</p><p class="texto-pequeno texto-sec">Gata siamés · 2 años</p></div></div></td>
+              <td>Jorge Pineda</td><td><span class="estado estado--info">Plan Felino</span></td><td class="texto-sec">Desparasitación · 3 oct.</td>
+              <td class="tabla__acciones"><a class="boton boton--texto boton--compacto" href="clinica-registro.html#nala">Ver historial</a></td>
             </tr>
             <tr class="paciente" data-plan="integral">
-              <td><div class="fila"><span class="mosaico mosaico--sm mosaico--redondo mosaico--mascota"><span class="icon icon--sm i-paw"></span></span><div><p class="texto-fuerte">Rocky</p><p class="texto-pequeno texto-sec">Bulldog francés · 5 años</p></div></div></td>
-              <td>Diana Castro</td><td><span class="estado estado--info">Plan Integral</span></td><td class="texto-sec">Control general · 19 oct.</td>
-              <td class="tabla__acciones"><a class="boton boton--texto boton--compacto" href="clinica-registro.html">Ver historial</a></td>
-            </tr>
-            <tr class="paciente" data-plan="basico">
-              <td><div class="fila"><span class="mosaico mosaico--sm mosaico--redondo mosaico--mascota"><span class="icon icon--sm i-paw"></span></span><div><p class="texto-fuerte">Nala</p><p class="texto-pequeno texto-sec">Gata siamés · 2 años</p></div></div></td>
-              <td>Jorge Pineda</td><td><span class="estado estado--info">Plan Básico</span></td><td class="texto-sec">Desparasitación · 3 oct.</td>
-              <td class="tabla__acciones"><a class="boton boton--texto boton--compacto" href="clinica-registro.html">Ver historial</a></td>
-            </tr>
-            <tr class="paciente" data-plan="integral">
-              <td><div class="fila"><span class="mosaico mosaico--sm mosaico--redondo mosaico--mascota"><span class="icon icon--sm i-paw"></span></span><div><p class="texto-fuerte">Simba</p><p class="texto-pequeno texto-sec">Golden retriever · 7 años</p></div></div></td>
+              <td><div class="fila"><img class="mosaico mosaico--sm mosaico--redondo mosaico--foto" src="../assets/fotos/simba.jpg" alt=""><div><p class="texto-fuerte">Simba</p><p class="texto-pequeno texto-sec">Golden retriever · 7 años</p></div></div></td>
               <td>Marta León</td><td><span class="estado estado--info">Plan Integral</span></td><td class="texto-sec">Radiografía · 25 sep.</td>
-              <td class="tabla__acciones"><a class="boton boton--texto boton--compacto" href="clinica-registro.html">Ver historial</a></td>
+              <td class="tabla__acciones"><a class="boton boton--texto boton--compacto" href="clinica-registro.html#simba">Ver historial</a></td>
             </tr>
           </tbody>
         </table>

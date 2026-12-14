@@ -324,6 +324,12 @@ select.campo__control {
   background: var(--color-acento-claro);
 }
 
+.mosaico--foto,
+img.avatar {
+  object-fit: cover;
+  background: var(--color-borde);
+}
+
 .mosaico--exito {
   background: var(--color-exito-claro);
   color: var(--color-exito);

@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Consulta guardada · Panel veterinaria · PetCare</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Raleway:wght@600;700&display=swap">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/icons.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/pages.css">
+</head>
+<body>
+  <div class="clinica">
+    <aside class="menu-lateral">
+      <a class="logo logo--inverso" href="clinica-resumen.html">
+        <span class="logo__marca" aria-hidden="true"><span class="icon icon--lg i-paw"></span></span>
+        <span class="menu-lateral__marca">PetCare<small>Panel veterinaria</small></span>
+      </a>
+      <nav aria-label="Panel veterinaria">
+        <a class="menu-lateral__enlace" href="clinica-resumen.html"><span class="icon i-home"></span>Resumen</a>
+        <a class="menu-lateral__enlace" href="clinica-solicitudes.html"><span class="icon i-file-text"></span>Solicitudes<span class="contador">3</span></a>
+        <a class="menu-lateral__enlace" href="clinica-pacientes.html" aria-current="page"><span class="icon i-users"></span>Pacientes</a>
+        <a class="menu-lateral__enlace" href="clinica-planes.html"><span class="icon i-shield-check"></span>Mis planes</a>
+      </nav>
+      <div class="menu-lateral__pie">
+        <div class="menu-lateral__usuario"><img class="avatar" src="../assets/fotos/andrea.jpg" alt=""><p>Dra. Andrea Gómez<small>Clínica San Roque</small></p></div>
+        <a class="menu-lateral__enlace" href="login.html"><span class="icon i-logout"></span>Cerrar sesión</a>
+      </div>
+    </aside>
+
+    <main class="clinica__contenido">
+      <section class="tarjeta confirmacion" aria-labelledby="titulo-confirmacion">
+        <span class="mosaico mosaico--lg mosaico--redondo mosaico--exito"><span class="icon icon--2xl i-check-circle"></span></span>
+        <h1 id="titulo-confirmacion">Consulta guardada</h1>
+        <p class="texto-sec">La consulta quedó en la historia clínica del paciente. Si marcaste la opción, el dueño ya puede ver las indicaciones en su cuenta de PetCare.</p>
+        <span class="estado estado--afiliada">Firmada por Dra. Andrea Gómez</span>
+        <dl class="resumen">
+          <div><dt>Fecha</dt><dd>9 nov. 2026</dd></div>
+          <div><dt>Consultorio</dt><dd>Consultorio 1</dd></div>
+          <div><dt>Clínica</dt><dd>Clínica Veterinaria San Roque</dd></div>
+        </dl>
+        <div class="fila fila--envuelve">
+          <a class="boton boton--texto" href="clinica-resumen.html">Volver al resumen</a>
+          <a class="boton boton--primario" href="clinica-pacientes.html">Ir a pacientes</a>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

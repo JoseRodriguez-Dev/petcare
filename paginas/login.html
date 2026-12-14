@@ -22,29 +22,57 @@
     </aside>
 
     <main class="acceso__principal">
-      <form class="formulario" action="panel.html">
+      <div class="formulario login">
         <div class="pila pila--apretada">
           <h1>Inicia sesión</h1>
-          <p class="texto-sec">Dueños de mascotas y veterinarias usan la misma cuenta.</p>
+          <p class="texto-sec">Elige tu tipo de cuenta para ingresar.</p>
         </div>
-        <label class="campo">
-          <span class="campo__etiqueta">Correo electrónico</span>
-          <input class="campo__control" type="email" name="correo" placeholder="nombre@correo.com" autocomplete="email" required>
-        </label>
-        <label class="campo">
-          <span class="campo__etiqueta">Contraseña</span>
-          <span class="campo__clave"><input class="campo__control" type="password" name="clave" placeholder="Tu contraseña" autocomplete="current-password" required><span class="icon i-eye" aria-hidden="true"></span></span>
-        </label>
-        <div class="fila fila--entre">
-          <label class="casilla texto-pequeno texto-sec"><input type="checkbox" name="recordar">Recordarme</label>
-          <a class="enlace texto-pequeno" href="login.html">¿Olvidaste tu contraseña?</a>
-        </div>
-        <button class="boton boton--primario boton--bloque" type="submit">Iniciar sesión</button>
+
+        <fieldset class="pestanas pestanas--llenas" aria-label="Tipo de cuenta">
+          <label class="pestana"><input class="sr-only" type="radio" name="rol" id="rol-dueno" checked>Dueño</label>
+          <label class="pestana"><input class="sr-only" type="radio" name="rol" id="rol-veterinaria">Veterinaria</label>
+        </fieldset>
+
+        <form class="pila login__form login__form--dueno" action="panel.html">
+          <label class="campo">
+            <span class="campo__etiqueta">Correo electrónico</span>
+            <input class="campo__control" type="email" placeholder="nombre@correo.com" autocomplete="email" required pattern="laura\.martinez@petcare\.co" title="Correo no registrado">
+            <span class="campo__error">Este correo no está registrado como dueño de mascota.</span>
+          </label>
+          <label class="campo">
+            <span class="campo__etiqueta">Contraseña</span>
+            <span class="campo__clave"><input class="campo__control" type="password" placeholder="Tu contraseña" autocomplete="current-password" required pattern="Foxy2026" title="Contraseña incorrecta"><span class="icon i-eye" aria-hidden="true"></span></span>
+            <span class="campo__error">La contraseña no es correcta.</span>
+          </label>
+          <div class="fila fila--entre">
+            <label class="casilla texto-pequeno texto-sec"><input type="checkbox">Recordarme</label>
+            <a class="enlace texto-pequeno" href="login.html">¿Olvidaste tu contraseña?</a>
+          </div>
+          <button class="boton boton--primario boton--bloque" type="submit">Iniciar sesión</button>
+        </form>
+
+        <form class="pila login__form login__form--veterinaria" action="clinica-resumen.html">
+          <label class="campo">
+            <span class="campo__etiqueta">Correo de la clínica</span>
+            <input class="campo__control" type="email" placeholder="clinica@correo.com" autocomplete="email" required pattern="andrea\.gomez@sanroque\.vet" title="Correo no registrado">
+            <span class="campo__error">Este correo no está registrado como veterinaria.</span>
+          </label>
+          <label class="campo">
+            <span class="campo__etiqueta">Contraseña</span>
+            <span class="campo__clave"><input class="campo__control" type="password" placeholder="Tu contraseña" autocomplete="current-password" required pattern="SanRoque2026" title="Contraseña incorrecta"><span class="icon i-eye" aria-hidden="true"></span></span>
+            <span class="campo__error">La contraseña no es correcta.</span>
+          </label>
+          <div class="fila fila--entre">
+            <label class="casilla texto-pequeno texto-sec"><input type="checkbox">Recordarme</label>
+            <a class="enlace texto-pequeno" href="login.html">¿Olvidaste tu contraseña?</a>
+          </div>
+          <button class="boton boton--primario boton--bloque" type="submit">Entrar al panel de la clínica</button>
+        </form>
+
         <p class="separador-texto texto-sec">¿No tienes cuenta? <a class="enlace" href="registro.html">Regístrate</a></p>
-        <p class="separador-texto texto-pequeno texto-sec">¿Eres veterinaria? <a class="enlace" href="clinica-resumen.html">Entra al panel de la clínica</a></p>
         <p class="fila fila--apretada texto-pequeno texto-sec"><span class="icon icon--xs i-lock"></span>Tus datos se protegen según la Ley 1581 de 2012</p>
         <a class="enlace texto-pequeno" href="../index.html">← Volver al inicio</a>
-      </form>
+      </div>
     </main>
   </div>
 </body>
